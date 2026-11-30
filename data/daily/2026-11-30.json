@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-30",
+  "status": "normal",
+  "entries": [
+    {
+      "id": "2026-11-30-01",
+      "category": "平台动态",
+      "title": "豆包灰测购物入口，抖音商城商品卡与直播间进入同一推荐流",
+      "summary": "字母榜在豆包侧边栏观察到购物入口。点开后，商品卡与直播间按兴趣混排，用户还能就商品继续提问。该入口仍在灰测。",
+      "insight": "为参加灰测的账号分别记录对话回答与购物信息流里的品牌曝光，标清商品卡、直播间和追问入口。",
+      "published": "2026-11-25",
+      "links": [
+        {
+          "url": "https://www.36kr.com/p/4084703322499714?f=rss",
+          "text": "字母榜 / 36氪"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "region": "国内",
+      "platform": "豆包",
+      "platform_topic": "购物与交易"
+    },
+    {
+      "id": "2026-11-30-02",
+      "category": "行业方法论",
+      "title": "Forter 商户样本中，Muse 占上周 AI 代理代下订单的 53%",
+      "summary": "Forter 的 11 月 30 日更新显示，11 月 23–29 日在其商户网络识别到的代理代下订单中，Muse 占 53%、Grok 占 19%、ChatGPT 占 18%。该分母只计代理代用户提交的订单。",
+      "insight": "向零售客户分别报告 AI 推荐曝光、引荐访问与代理下单，并注明接入的商户范围。",
+      "published": "2026-11-30",
+      "links": [
+        {
+          "url": "https://ai.forter.com/agentic-bfcm",
+          "text": "Forter Intelligence"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C",
+      "region": "海外"
+    },
+    {
+      "id": "2026-11-30-03",
+      "category": "平台动态",
+      "title": "Bing AI Mode 测试来源侧栏，默认展开引用卡片并折叠其他链接",
+      "summary": "Search Engine Watch 观察到，用户点击回答中的“View all”后，右侧面板默认展示来源标题、摘要和网址，其他链接需展开才能查看。",
+      "insight": "将默认可见的来源卡片与需要二次点击的链接分开计数，向客户说明相同引用次数对应的展示机会。",
+      "published": "2026-11-25",
+      "links": [
+        {
+          "url": "https://searchenginewatch.com/bing-ai-mode-tests-slide-out-panel-with-collapsible-sources-and-all-links/",
+          "text": "Search Engine Watch"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "region": "海外",
+      "platform": "Copilot",
+      "platform_topic": "引用与呈现"
+    },
+    {
+      "id": "2026-11-30-04",
+      "category": "行业方法论",
+      "title": "1,255 个买家问题样本中，ChatGPT API 与 Google AI Overviews 引用出版物的占比分别为 38.0% 和 15.7%",
+      "summary": "Machine Relations Index 的 11 月 27 日版显示，在角色可分类的引用中，编辑出版物分别占 ChatGPT API 的 4,729/12,437 和 Google AI Overviews 的 518/3,304。",
+      "insight": "为每个平台按信源类型单建基线，报告中同时标明问题集、调用入口和可分类引用的分母。",
+      "published": "2026-11-27",
+      "links": [
+        {
+          "url": "https://machinerelations.ai/findings/editorial-share-of-ai-citations",
+          "text": "Machine Relations Index"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C",
+      "region": "海外"
+    },
+    {
+      "id": "2026-11-30-05",
+      "category": "平台动态",
+      "title": "Bing AI Mode 被观察到取消部分广告外框，付费内容更接近自然回答",
+      "summary": "Search Engine Roundtable 对比新旧样例，发现新样例中的广告没有此前的外框，视觉上更接近回答正文。报道未确认全面上线。",
+      "insight": "审查 Bing 回答截图时保留广告标识和上下文，避免将付费出现计入自然推荐。",
+      "published": "2026-11-27",
+      "links": [
+        {
+          "url": "https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html",
+          "text": "Search Engine Roundtable"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "region": "海外",
+      "platform": "Copilot",
+      "platform_topic": "广告与商业化"
+    },
+    {
+      "id": "2026-11-30-06",
+      "category": "新技术",
+      "title": "Peec AI 推出 Routines，支持定期检查竞品可见度与引用来源（信源为企业发布稿）",
+      "summary": "Peec AI 的产品说明显示，用户可用自然语言定义周期任务，指定所用工具与权限，按周比较竞品表现并找出变化最大的来源。",
+      "insight": "将每周监测的问题集、比较对象和审批条件固定下来，便于追溯客户报告中的变化。",
+      "published": "2026-11-25",
+      "links": [
+        {
+          "url": "https://peec.ai/blog/peec-agent-routines",
+          "text": "Peec AI 产品公告"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B",
+      "region": "海外"
+    }
+  ],
+  "highlights": [
+    "豆包把商品卡和直播间放进同一推荐流，Forter 则从订单端看到了代理代购。客户报表需要分别回答品牌被看见了多少次、又有多少订单由代理提交。",
+    "Bing 同时测试来源侧栏与广告样式。监测品牌曝光时，除了是否出现，还要记录来源卡片是否默认展开，以及出现的位置是否属于付费展示。"
+  ],
+  "run": {
+    "websearch_calls": 168,
+    "webfetch_calls": 67,
+    "candidates": 41,
+    "selected": 6,
+    "domestic_ratio": 0.16666666666666666,
+    "domestic_ratio_30d": 0.19047619047619047
+  }
+}
