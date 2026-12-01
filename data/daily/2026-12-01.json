@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-01",
+  "status": "normal",
+  "highlights": [
+    "知乎向 DeepSeek 开放检索，瑞众保险把官网改造与引用监测写入采购需求。前者提供了可观察的内容入口，后者给出了品牌方的验收口径。",
+    "同一问题多次采样可以估算引用波动，电商引荐访问则需要回到站点统计。两类指标对应不同环节。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-01-01",
+      "region": "国内",
+      "category": "平台动态",
+      "title": "DeepSeek 获知乎开放检索接口，可检索问答、文章与热榜",
+      "summary": "字母榜 11 月 29 日报道，知乎与 DeepSeek 于 11 月 27 日达成内容合作，通过数据开放平台提供社区问答、文章、热榜及话题讨论的检索访问。",
+      "insight": "用同一组品类问题跟踪回答中指向知乎的链接，分开记录问答与文章的实际引用频次。",
+      "published": "2026-11-29",
+      "links": [
+        {
+          "url": "https://eu.36kr.com/en/p/4090360491244169",
+          "text": "字母榜／36氪"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "platform": "DeepSeek",
+      "platform_topic": "检索与收录"
+    },
+    {
+      "id": "2026-12-01-02",
+      "region": "国内",
+      "category": "市场动态",
+      "title": "瑞众保险征集一年期 GEO 服务供应商，将品牌语料、官网改造和效果监测纳入比选",
+      "summary": "采购公告列出品牌语料库、语义关键词、官网结构化数据改造与监测等交付内容，要求提供可核验的同类业绩，拟通过综合评分选取一家供应商。",
+      "insight": "准备保险客户方案时，可把语料交付、官网改动、引用提及率和正向推荐率逐项对应到验收证据。",
+      "published": "2026-11-26",
+      "links": [
+        {
+          "url": "https://110106.bidcenter.com.cn/bidinfo-1-a0f73512c37219a901736ef7bf25a3d110b599ba0d4087c1.html",
+          "text": "采招网刊载采购公告"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-01-03",
+      "region": "海外",
+      "category": "行业方法论",
+      "title": "引用稳定性研究提出，同题同一时点至少重复采样两次，才可区分随机波动与变化",
+      "summary": "Elementera AI 团队在 arXiv 预印本中用测量模型和模拟实验说明，单次回答没有出现某来源，无法据此判定该来源已退出引擎选用范围。不同采集入口和采样时点也会影响引用率的可比性。",
+      "insight": "在报告里注明引擎入口、问题集和重复次数，再判断引用下降是否超过同一时点的抽样波动。",
+      "published": "2026-11-26",
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.36697",
+          "text": "arXiv 预印本"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    },
+    {
+      "id": "2026-12-01-04",
+      "region": "海外",
+      "category": "平台动态",
+      "title": "Google AI Mode 测试问卷式追问，用户可点选预设答案",
+      "summary": "Search Engine Roundtable 记录了两位观察者发现的测试界面。AI Mode 在追问时提供可选回答，用户可以点选以继续对话。",
+      "insight": "复测品牌表现时保存首轮问题和后续选项，便于还原用户缩小选择范围后的推荐结果。",
+      "published": "2026-11-30",
+      "links": [
+        {
+          "url": "https://www.seroundtable.com/google-ai-mode-follow-up-questionnaire-42640.html",
+          "text": "Search Engine Roundtable"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "platform": "Google",
+      "platform_topic": "引用与呈现"
+    },
+    {
+      "id": "2026-12-01-05",
+      "region": "海外",
+      "category": "行业方法论",
+      "title": "Adobe 观察到美国感恩节零售网站的 AI 引荐流量同比增长 163%",
+      "summary": "Adobe 假日购物跟踪页披露感恩节当日的实际访问增幅。11 月 30 日的报道将统计日确认为 11 月 26 日。该数字衡量从 AI 服务来到零售网站的访问。",
+      "insight": "在购物季报告里单列 AI 引荐访问，再用订单数据检验这些访问的成交率。",
+      "published": "2026-11-30",
+      "links": [
+        {
+          "url": "https://www.stateofaimarketing.co/news/holiday-ai-shopping-2026/",
+          "text": "The State of AI Marketing"
+        },
+        {
+          "text": "Adobe 假日购物跟踪",
+          "url": "https://business.adobe.com/resources/holiday-shopping-report.html?isappinstalled=0"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    }
+  ],
+  "run": {
+    "websearch_calls": 61,
+    "webfetch_calls": 29,
+    "candidates": 9,
+    "selected": 5,
+    "domestic_ratio": 0.4,
+    "domestic_ratio_30d": 0.20224719101123595
+  }
+}
