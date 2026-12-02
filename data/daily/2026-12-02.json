@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-02",
+  "status": "normal",
+  "highlights": [
+    "Google 首次在面向全球站点的 AI 搜索报表中加上点击，用户收藏也开始跨搜索、AI 功能和 Discover 生效。",
+    "AI 购物需要分别观察消费者点入网站和智能体直接访问。黑五零售样本给出了两条路径的差异。",
+    "国内百货零售的 GEO 需求已有成交公告，可按采购阶段跟踪。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-02-01",
+      "category": "平台动态",
+      "platform": "Google",
+      "platform_topic": "测量与数据",
+      "region": "海外",
+      "title": "Google Search Console 向全球站点开放 AI 搜索点击数据",
+      "summary": "Google 开始在 Search Console 显示来自 AI Overviews 与 AI Mode 的点击量和点击率，并将分批推出查询主题组与 AI 展示份额，使站点能观察不同主题下的曝光和访问。",
+      "insight": "为客户按查询主题建立曝光、点击和点击率基线，待展示份额到位后再补充主题覆盖对比。",
+      "published": "2026-12-01",
+      "links": [
+        {
+          "text": "Digiday",
+          "url": "https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-02-02",
+      "category": "平台动态",
+      "platform": "Google",
+      "platform_topic": "引用与呈现",
+      "region": "海外",
+      "title": "Google 将偏好信源与 Discover 关注合并为 Favorites，覆盖 AI 搜索",
+      "summary": "Google 将搜索的 Preferred Sources 和 Discover 的 Follows 合并为 Favorites。用户收藏出版商或创作者后，偏好会应用到 Top Stories、搜索的 AI 功能及 Discover，原有关注和偏好会自动迁移。",
+      "insight": "对内容客户用收藏与未收藏两组账号复测同题，单独观察个性化带来的曝光差异。",
+      "published": "2026-12-01",
+      "links": [
+        {
+          "text": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-02-03",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "广百股份公布 GEO 推广服务采购结果",
+      "summary": "采招网公开的公告正文显示，广百股份通过邀请采购采购生成式引擎优化推广服务，并于 12 月 1 日公布成交结果。公开正文对成交金额及供应商名称部分信息作了遮盖。",
+      "insight": "把百货零售纳入 GEO 商机监测，并记录邀请采购到成交的阶段变化。",
+      "published": "2026-12-01",
+      "links": [
+        {
+          "text": "采招网",
+          "url": "https://m.bidcenter.com.cn/news-4-457059097.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-02-04",
+      "category": "平台动态",
+      "platform": "ChatGPT",
+      "platform_topic": "检索与收录",
+      "region": "海外",
+      "title": "ChatGPT 在美国逐步推出活动检索，可返回 Ticketmaster 与 JamBase 票务链接",
+      "summary": "OpenAI 11 月 30 日宣布在美国逐步推出活动检索。12 月 1 日的文档变更记录显示，ChatGPT 可综合 Ticketmaster、JamBase 与网页结果呈现演唱会、体育等活动信息，用户可通过外部票务链接购票。",
+      "insight": "为文娱客户核对票务平台与官网的场次、场馆、城市信息，并用同题测试两类来源是否出现。",
+      "published": "2026-12-01",
+      "links": [
+        {
+          "text": "AI Docs Watch",
+          "url": "https://docswatch.stevetoth.ai/openai/chatgpt-search/2026-12-01/"
+        },
+        {
+          "text": "OpenAI 更新日志",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-02-05",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "DataDome 黑五样本显示 AI 引荐购物会话增长 44%，ChatGPT 占 95.3%",
+      "summary": "DataDome 分析 11 月 22 至 30 日的零售站点网络数据。相对大促前，黑五 AI 引荐购物会话增 44%，其中 ChatGPT 占 95.3%。同日 AI 智能体访问量增 47%，结账页上的智能体请求增 77%。",
+      "insight": "把用户经 AI 点击到站与智能体直接访问分开统计，分别评估获客和代理购物表现。",
+      "published": "2026-12-01",
+      "links": [
+        {
+          "text": "DataDome",
+          "url": "https://datadome.co/threat-research/ai-agents-outpaced-humans-during-black-friday-2026/"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    }
+  ],
+  "run": {
+    "candidates": 27,
+    "selected": 5,
+    "domestic_ratio": 0.2,
+    "domestic_ratio_30d": 0.2045,
+    "websearch_calls": 119,
+    "webfetch_calls": 54
+  }
+}
