@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-04",
+  "status": "normal",
+  "highlights": [
+    "可信信源交付开始细化到建库、审校和存证。人民网的机构服务与青岛的双语及行业语料库，给出了两种供给规模下的交付参照。",
+    "汽车品牌 GEO 采购已有公开候选和报价，方案商可结合评审阶段与正式成交结果更新报价参照。",
+    "海外监测要区分展示资格、回答引用和购物转化。三层各自设基线，才能判断结果来自平台入口变化还是内容与测量差异。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-04-01",
+      "category": "新技术",
+      "region": "国内",
+      "title": "人民网正式上线「人民信源」服务平台",
+      "summary": "人民网 12 月 3 日上线「人民信源」。平台面向机构和模型应用伙伴，提供从诊断、建库、审校到合规供给、存证和监测的服务，并提供网站 AI 友好化改造等可选模块。",
+      "insight": "为政企项目把信源审校、合规供给和版本存证写成独立交付项。",
+      "published": "2026-12-03",
+      "links": [
+        {
+          "text": "人民网",
+          "url": "https://finance.people.com.cn/n1/2026/1203/c1004-40845315.html"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-04-02",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "岚图汽车公示 GEO 采购候选，第一候选含税报价 103.88 万元",
+      "summary": "东风采购平台 12 月 3 日披露岚图汽车 GEO 项目评审结果。上海数珩信息科技、北京神州数码云计算和北京速途网络分列前三，第一候选含税报价 103.88 万元，公示期为 12 月 2 日至 3 日。",
+      "insight": "汽车 GEO 投标可用候选报价做同类项目参考，后续跟踪正式成交与验收口径。",
+      "published": "2026-12-03",
+      "links": [
+        {
+          "text": "东风汽车采购招投标交易平台",
+          "url": "https://etp.dfmc.com.cn/jyxx/004002/004002003/20261203/5d61ca60-4009-4e2e-a90a-64a87d236898.html"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-04-03",
+      "category": "平台动态",
+      "platform": "Google",
+      "platform_topic": "引用与呈现",
+      "region": "海外",
+      "title": "Google 将三个第三方展示模块扩展至欧洲经济区的 AI 搜索",
+      "summary": "12 月 3 日 Google 确认生态系统轮播可出现在欧洲经济区的 AI Mode。4 日又确认聚合商及直供商模块可出现在当地的 AI Mode 和 AI Overviews。站点需在 Search Console 中保持纳入生成式 AI 功能，才具备展示资格。",
+      "insight": "面向欧洲的酒旅、本地和零售项目按展示模块跟踪，并核对站点纳入状态。",
+      "published": "2026-12-04",
+      "links": [
+        {
+          "text": "Google 直供商功能文档",
+          "url": "https://developers.google.com/search/docs/appearance/supplier-feature"
+        },
+        {
+          "text": "Google 聚合商功能文档",
+          "url": "https://developers.google.com/search/docs/appearance/aggregator-feature"
+        },
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-european-ecosystem-carousel-ai-mode-42673.html"
+        },
+        {
+          "text": "Google Search Central 开发者文档",
+          "url": "https://developers.google.com/search/docs/appearance/ecosystem-carousel"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-04-04",
+      "category": "新技术",
+      "region": "海外",
+      "title": "NIQ 与 Similarweb 推出 AI 购物测量产品，覆盖逾 90 家美国线上零售商的销售数据",
+      "summary": "NIQ 12 月 2 日推出与 Similarweb 合作开发的 Agentic Commerce Measurement，衡量 AI 推荐、商品页访问和线上销售之间的关联。销售数据来自逾 90 家美国线上零售商，具体归因算法尚未披露。",
+      "insight": "为零售 GEO 分别建推荐、到站与销售指标，向测量供应商索要匹配口径。",
+      "published": "2026-12-03",
+      "links": [
+        {
+          "text": "PPC Land",
+          "url": "https://ppc.land/niq-links-ai-shopping-picks-to-sales-at-over-90-us-e-retailers/"
+        },
+        {
+          "text": "NIQ 发布稿",
+          "url": "https://www.businesswire.com/news/home/20261202683257/en/NIQ-and-Similarweb-Launch-Agentic-Commerce-Measurement-Linking-AI-Product-Recommendations-to-Online-Sales"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "B"
+    },
+    {
+      "id": "2026-12-04-05",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Stacker 实测六个 AI 入口，样本中 ChatGPT 与 Claude 的回答带引用比例差近 40 个百分点",
+      "summary": "Stacker 分析了 2026 年 5 至 11 月经 Scrunch 采集的约 110 万条回答和逾 770 万条引用。ChatGPT 的回答带引用比例为 98.4%，Claude 为 59.1%。客户问题样本偏向个人金融和健康。",
+      "insight": "用同一问题集按平台建立引用基线，分别观察回答带链接率与品牌获引率。",
+      "published": "2026-12-02",
+      "links": [
+        {
+          "text": "Stacker 一手研究",
+          "url": "https://stacker.com/blog/which-ai-platforms-show-their-sources-what-6-months-of-data-reveals"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    },
+    {
+      "id": "2026-12-04-06",
+      "category": "新技术",
+      "secondary_category": "市场动态",
+      "region": "国内",
+      "title": "青岛日报社发布可信 GEO 平台，同步启动双语城市和海洋主题语料库",
+      "summary": "青岛日报社 12 月 3 日发布「青岛可信 GEO」，启动双语城市与海洋主题语料库，并与盐阜大众报报业集团、传播大脑签署战略合作协议。平台覆盖网站体检、AI 可见度诊断、语料沉淀、分发与监测。（信源为企业发布稿）",
+      "insight": "区域和文旅项目可按事实原稿校对双语表述，并把跨区域信源交叉核验纳入验收。",
+      "published": "2026-12-03",
+      "links": [
+        {
+          "text": "观媒网转载观海新闻",
+          "url": "https://guan.media/news/detail_75666.html?from=articlepage"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B"
+    }
+  ],
+  "run": {
+    "candidates": 60,
+    "selected": 6,
+    "domestic_ratio": 0.5,
+    "domestic_ratio_30d": 0.2556,
+    "websearch_calls": 156,
+    "webfetch_calls": 94
+  }
+}
