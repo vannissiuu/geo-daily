@@ -2,6 +2,7 @@
 """对 data/daily、data/weekly、data/monthly 做程序化检查（rules/04 第 6 节 C01–C25、rules/05 第 5 节 W01–W09、rules/06 第 5 节 M01–M09）。
 
 用法（仓库根）：python3 tools/check_data.py [-v]
+  --publication-base REF  只检查 REF 之后待推送提交中新加的疑似凭证
   -v  打印全部告警/错误明细（默认每项最多 5 条样例）
 legacy 文件按 04 6.3 / 8.4 豁免：豁免项只告警（并计入 C21），不报错。
 退出码：有“错误”则 1，否则 0。
@@ -856,7 +857,12 @@ def check_monthly(files, days):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("-v", "--verbose", action="store_true")
+    ap.add_argument("--publication-base", metavar="REF", help="只扫描相对 REF 待发布的提交")
     args = ap.parse_args()
+    if args.publication_base is not None:
+        from check_publication_secrets import check
+
+        return check(args.publication_base)
     dfiles = sorted(glob.glob(os.path.join(REPO, "data", "daily", "*.json")))
     wfiles = sorted(glob.glob(os.path.join(REPO, "data", "weekly", "*.json")))
     mfiles = sorted(glob.glob(os.path.join(REPO, "data", "monthly", "*.json")))
