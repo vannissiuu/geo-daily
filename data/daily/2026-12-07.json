@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-07",
+  "status": "normal",
+  "highlights": [
+    "同一批新页的配对实测显示，AI 搜索爬虫的抓取覆盖与 Googlebot 存在差距。Clarity 新开放的数据接口可辅助站点分别检查抓取与引用。",
+    "国内媒体继续把事实供给做成可交付产品，每经上线财经语料工作流，新华网将真实问句整理为品牌和文旅 GEO 的需求资料。",
+    "AI 回答广告需要同时检查相关性和增量。微软着手改善追问广告匹配，OpenAI 披露了使用地域留出组评估增量的实例。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-07-01",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "2,677 个站点账户样本中，AI 搜索爬虫 30 天内抓到的新页比例低于 Googlebot",
+      "summary": "12 月 3 日发布的预印本用 Prerender 客户日志对同批新页做配对比较。样本中位站点的 30 天抓取覆盖率，AI 搜索爬虫为 28%–47%，Googlebot 为 80%–97%。",
+      "insight": "为关键新页单列 AI 爬虫首访与 30 天覆盖率，别用传统搜索收录情况推算。",
+      "published": "2026-12-03",
+      "links": [
+        {
+          "text": "arXiv 预印本",
+          "url": "https://arxiv.org/abs/2612.05157"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    },
+    {
+      "id": "2026-12-07-02",
+      "category": "新技术",
+      "region": "国内",
+      "title": "每日经济新闻发布 GEO 智能体和财经语料库",
+      "summary": "12 月 4 日，每日经济新闻与每经科技发布智见 GEO 智能体和每经财经语料库。工具覆盖可见度诊断、百科语料生产和效果评估，语料库由财经新闻及百科语料两部分组成。（信源为企业发布稿）",
+      "insight": "在财经客户交付中保留公告和报道出处，把语料审校与问答复测接成同一流程。",
+      "published": "2026-12-04",
+      "links": [
+        {
+          "text": "每日经济新闻",
+          "url": "https://m.nbd.com.cn/articles/2026-12-04/4668739.html"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B"
+    },
+    {
+      "id": "2026-12-07-03",
+      "category": "新技术",
+      "region": "国内",
+      "title": "新华网推出 AI 引擎意图洞察产品，将真实问句整理为 GEO 问题池",
+      "summary": "新华网 12 月 2 日在博鳌启动 AI 引擎意图洞察产品，交付意图清单、场景与决策分析、真实问题池，并在同场发布 GEO 文旅项目调研报告。（信源为企业发布稿）",
+      "insight": "设计文旅 GEO 题集时保留用户原话、需求场景和决策阶段，并随问句变化更新。",
+      "published": "2026-12-03",
+      "links": [
+        {
+          "text": "新华网",
+          "url": "https://www3.xinhuanet.com/digital/20261203/0552d6c8c1914be1a24e4535e7f3b9a8/c.html"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B"
+    },
+    {
+      "id": "2026-12-07-04",
+      "category": "新技术",
+      "region": "海外",
+      "title": "Microsoft Clarity 通过 MCP 开放 AI 引用、爬虫活动和主题洞察数据",
+      "summary": "Microsoft Clarity 12 月 2 日宣布，AI 助手可通过更新后的 MCP 服务读取站点的 AI 引用、爬虫活动及主题洞察。PPC Land 核对软件清单发现，共新增 22 项 AI 可见度工具。",
+      "insight": "可将引用和爬虫活动接入同一诊断流程，按页面排查抓取到引用之间的断点。",
+      "published": "2026-12-03",
+      "links": [
+        {
+          "text": "PPC Land",
+          "url": "https://ppc.land/microsoft-clarity-hands-ai-assistants-22-tools-to-track-ai-citations-and-bots/"
+        },
+        {
+          "text": "Microsoft Clarity 官方公告",
+          "url": "https://clarity.microsoft.com/blog/ai-visibility-clarity-mcp-server/"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-07-05",
+      "category": "平台动态",
+      "platform": "ChatGPT",
+      "platform_topic": "广告与商业化",
+      "region": "海外",
+      "title": "ChatGPT Ads 新披露三项广告案例，包含地域留出测试结果",
+      "summary": "OpenAI 12 月 2–4 日公布新广告案例。Omnilux 与 Haus 的地域留出测试估计新客订单增长 1.7%、站点访问增长 2.3%，结果仅供方向性判断。",
+      "insight": "把新访客占比和因果增量分开，条件允许时以留出组评估 ChatGPT 广告贡献。",
+      "published": "2026-12-06",
+      "links": [
+        {
+          "text": "MOBAEO 12 月 6 日报道",
+          "url": "https://mobaeo.com/en/blog/openai-publishes-chatgpt-ads-case-studies-from-mandarin-oriental-omnilux"
+        },
+        {
+          "text": "OpenAI 的 Omnilux 案例",
+          "url": "https://openai.com/ads/customers/omnilux/"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-07-06",
+      "category": "平台动态",
+      "platform": "Copilot",
+      "platform_topic": "广告与商业化",
+      "region": "海外",
+      "title": "微软确认正在改进 Bing AI Mode 广告的定向匹配",
+      "summary": "Search Engine Roundtable 12 月 4 日记录到，Bing AI Mode 的 SEO 工具追问出现建筑工具广告。微软 AI 产品负责人确认正改进匹配，报道未披露上线时间和覆盖范围。",
+      "insight": "按首问和追问分别测试广告相关性，记录误配样例及出现环境。",
+      "published": "2026-12-04",
+      "links": [
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    }
+  ],
+  "run": {
+    "candidates": 57,
+    "selected": 6,
+    "domestic_ratio": 0.3333,
+    "domestic_ratio_30d": 0.2326,
+    "websearch_calls": 176,
+    "webfetch_calls": 109
+  }
+}
