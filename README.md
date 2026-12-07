@@ -28,7 +28,7 @@
 1. **采集**：云端定时任务每个工作日北京时间 10:00 启动，读取 `rules/` 和 `config/`，联网采集并筛选。
 2. **写数据**：生成 `data/daily/当天日期.json` 和 `data/runs/当天日期.json`；周一另写 `data/weekly/` 下的周度总结；每月第一个工作日另写 `data/monthly/` 下的上月月度情报。
 3. **本地检查**：先运行检查脚本，不通过就修正，直到通过。
-4. **提交**：检查通过后 commit 并 push 到 `main`。
+4. **提交**：检查通过后 commit，再使用 `git fetch origin main && python3 tools/check_data.py --publication-base FETCH_HEAD && git push origin HEAD:main`。检查失败时不要推送。
 5. **Actions 再检查**：GitHub Actions 重新跑一遍检查，失败则整个流程中止，网站保持上一版不变。
 6. **发布**：检查通过后自动构建并发布到 GitHub Pages，几分钟后网站更新。
 

@@ -210,7 +210,11 @@ WebFetch 若返回「需要批准」「PROVENANCE_REQUIRED」或权限请求超�
    git commit -m "daily: {D}（N 条）" -m "Co-Authored-By: Claude <noreply@anthropic.com>"
    ```
    有周结时：`daily: {D}（N 条）+ 周结 {区间}`（补跑的周结也写上区间）；有月度情报时再加 `+ 月度情报 {YYYY-MM}`。
-4. `git push`。被拒绝（远端有新提交）则 `git pull --rebase` 后重推；仍失败重试至多 3 次，之后如实汇报失败。**绝不 force push。**
+4. **必须使用下面整条命令推送**，不得拆开后单独执行推送，也不得跳过检查：
+   ```sh
+   git fetch origin main && python3 tools/check_data.py --publication-base FETCH_HEAD && git push origin HEAD:main
+   ```
+   凭证检查失败时停止发布，只汇报文件、行号和类别，不抄录命中的内容；不要反复重试。若仅因远端有新提交被 Git 拒绝，`git pull --rebase` 后从上述整条命令重新跑，至多重试 3 次。**绝不 force push。**
 5. 提交后 `git log -1 --stat` 确认变更文件都在 `data/` 下。
 
 ## 7 结束汇报
