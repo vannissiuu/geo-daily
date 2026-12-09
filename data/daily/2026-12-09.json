@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-09",
+  "status": "normal",
+  "highlights": [
+    "AI 可见度工具开始提供预采集的大规模问句基准，品牌横评仍需用自己的固定问题复测。",
+    "总台样本与海外跨行业报告都指向按行业核验信源，同时区分引用覆盖率和被引后的排位。",
+    "Google 的广告匹配规则与国内付费推荐调查提醒方案商分开记录自然引用、付费展示和事实审校。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-09-01",
+      "category": "新技术",
+      "region": "海外",
+      "title": "Ahrefs 发布覆盖五个 AI 搜索入口的 6 亿余提示词索引",
+      "summary": "Ahrefs 的 Brand Radar 新增 6 亿余条提示词及对应回答，覆盖 Google AI Overviews、AI Mode、Gemini、ChatGPT 和 Perplexity，可查询品牌提及、引用和竞品，并按主题及决策阶段筛选。提示词由真实搜索词和相关问题推导。",
+      "insight": "用索引补齐竞品基准，再用客户自己的固定问句跟踪变化。",
+      "published": "2026-12-08",
+      "links": [
+        {
+          "text": "Ahrefs",
+          "url": "https://ahrefs.com/blog/ai-prompt-index/"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-09-02",
+      "category": "行业方法论",
+      "region": "国内",
+      "title": "总台披露七平台 GEO 实测，被引回答中总台链接进前三占 45.19%",
+      "summary": "观媒网转载总台总经理室披露的 CSM 实测。研究对 10 个合作品牌各设 10 问，在 7 个平台收集 700 条回答。在引用总台内容的回答中，总台链接位列前三的占 45.19%。样本限于合作品牌。",
+      "insight": "验收时分别统计信源被引率和被引后的排位，保留样本限定。",
+      "published": "2026-12-09",
+      "links": [
+        {
+          "text": "观媒网转载总台总经理室研究披露",
+          "url": "https://guan.media/news/detail_77057.html?from=articlepage"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    },
+    {
+      "id": "2026-12-09-03",
+      "category": "舆情",
+      "region": "国内",
+      "title": "中国青年报调查付费 GEO 推荐，部分服务瞄准医生等专业人士",
+      "summary": "中国青年报记者调查发现，有服务商称付费可提高品牌或专业人士在 AI 回答中的曝光。一份报价单列出代运营基础套餐 1.98 万元。受访专家指出，伪造测评、评价并误导消费者，可能构成虚假或引人误解的商业宣传。",
+      "insight": "医疗等高风险项目应留存资质、事实来源和内容审校记录。",
+      "published": "2026-12-08",
+      "links": [
+        {
+          "text": "中国青年报／中国青年网",
+          "url": "https://news.youth.cn/jsxw/202612/t20261208_17003654.htm"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-09-04",
+      "category": "平台动态",
+      "region": "海外",
+      "title": "Google 确认精确及词组匹配广告已可进入 AI 搜索回答",
+      "summary": "Google 12 月 4 日向 Search Engine Roundtable 确认，直接表达商业意图的查询已可触发采用精确或词组匹配的搜索广告，出现在 AI Overviews 和 AI Mode。探索式问法仍走不同的匹配逻辑，AI 内广告表现并入常规报表。",
+      "insight": "把直接商业问法单列监测，分别记录赞助位和自然引用。",
+      "published": "2026-12-06",
+      "links": [
+        {
+          "text": "PPC Land",
+          "url": "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/"
+        },
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html"
+        },
+        {
+          "text": "Google Ads 帮助",
+          "url": "https://support.google.com/google-ads/answer/18826097?hl=en"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "platform": "Google",
+      "platform_topic": "广告与商业化"
+    },
+    {
+      "id": "2026-12-09-05",
+      "category": "市场动态",
+      "region": "海外",
+      "title": "Axel Springer 旗下媒体集团战略入股德国 GEO 服务商 scaile",
+      "summary": "Axel Springer 旗下 PREMIUM GROUP 对德国 GEO 公司 scaile 进行战略少数股权投资，金额未披露。双方计划结合旗下媒体资源及 scaile 的 AI 可见度监测与内容服务，PREMIUM GROUP 已在其商业业务中使用 scaile 技术。",
+      "insight": "做媒体合作方案时，分别衡量内容分发和后续可复测的引用。",
+      "published": "2026-12-07",
+      "links": [
+        {
+          "text": "Startup.eu",
+          "url": "https://www.startup.eu/investments/scaile-seed-12-2026"
+        },
+        {
+          "text": "scaile 官方公告",
+          "url": "https://scaile.tech/blog/reputation/pr/axel-springer-premium-group-invests-in-scaile"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "B"
+    },
+    {
+      "id": "2026-12-09-06",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Beamtrace 分析逾 13 万条 AI 回答，引用信源随行业而异",
+      "summary": "Beamtrace 汇总 8 月 10 日至 12 月 8 日其客户监测的逾 13 万条购买相关 AI 回答，覆盖逾 2,800 家企业。样本平均每条回答列 5.9 个信源；综合覆盖最广的网站也只出现在约 3% 的回答中，行业内的目录与评价平台各异。",
+      "insight": "按行业建引用信源清单，用自己的客户问题复测覆盖率。",
+      "published": "2026-12-08",
+      "links": [
+        {
+          "text": "Beamtrace",
+          "url": "https://beamtrace.com/research/ai-citation-sources"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    }
+  ],
+  "run": {
+    "candidates": 39,
+    "selected": 6,
+    "domestic_ratio": 0.3333,
+    "domestic_ratio_30d": 0.25,
+    "websearch_calls": 160,
+    "webfetch_calls": 110
+  }
+}
