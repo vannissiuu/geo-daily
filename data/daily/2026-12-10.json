@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-10",
+  "status": "normal",
+  "highlights": [
+    "Google 生成式搜索的曝光和点击数据可接入自动报表，品牌提及与论点引用仍需独立采样。",
+    "国内买方需求已落到具体场景，广汽领程把四平台问答引用写入采购，浏阳经开区把可信信息建设纳入招商服务。",
+    "海外内容优化与监测正在进一步细分，AI 购物已有专门融资，跨市场复测需要分别控制提问语言和地点。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-10-01",
+      "category": "平台动态",
+      "platform": "Google",
+      "platform_topic": "测量与数据",
+      "region": "海外",
+      "title": "Google Search Console API 开放生成式 AI 搜索表现数据",
+      "summary": "Google 12 月 9 日在 Search Analytics API 增加生成式 AI 范围，可取 AI Overviews、AI Mode 及 Discover 生成式功能的点击、展示和点击率，同步开放平台属性的 API 查询。",
+      "insight": "将 Google AI 搜索指标接入客户日报，按页面、地区与设备拆分。",
+      "published": "2026-12-09",
+      "source_type": "官方",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "Google Search Central",
+          "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-02",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "广汽领程公布 GEO 优化服务采购结果",
+      "summary": "12 月 9 日公开的邀请采购结果显示，广汽领程提出在 DeepSeek、豆包、千问和文心一言的关键词问答中提高品牌引用频率与优先度。公开页面对成交金额和供应商全称作了脱敏。",
+      "insight": "面向车企投标时，把四平台问题集、引用频次和引用位置写进验收方案。",
+      "published": "2026-12-09",
+      "source_type": "官方",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "采招网公开公告正文",
+          "url": "https://m.bidcenter.com.cn/news-4-458758327.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-03",
+      "category": "市场动态",
+      "region": "海外",
+      "title": "Curium 完成 900 万美元种子轮，优化 AI 购物推荐中的品牌呈现",
+      "summary": "Curium 披露由 General Catalyst 和 Nexus Venture Partners 领投、Vicus Ventures 参投的种子轮，计划增强内容优化能力并扩充团队。其产品识别品牌在 AI 推荐中的可见度缺口，并为购物代理优化内容。",
+      "insight": "对比 AI 购物方案时，要求同时核对推荐监测、内容迭代和跨引擎复测。",
+      "published": "2026-12-09",
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "YourStory",
+          "url": "https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-04",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "湖南日报智眸可信 GEO 签约浏阳经开区",
+      "summary": "湖南日报社与浏阳经开区签署战略合作协议，拟围绕招商政策、重点产业及园区企业建设可信知识，提升园区信息在主流 AI 大模型中的可见度和准确度。（信源为企业发布稿）",
+      "insight": "设计园区 GEO 交付时，分开管理招商政策来源、企业资料和更新责任。",
+      "published": "2026-12-09",
+      "source_type": "企业发布稿",
+      "soft_class": "B",
+      "links": [
+        {
+          "text": "湖南日报·新湖南客户端",
+          "url": "https://www.hunantoday.cn/news/xhn/202612/34472868.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-05",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Prebid 引用研究显示，出版机构提供 49% 的 AI 回答论据来源",
+      "summary": "Prebid 工作组基于 600 道美国购物和理财问题在四个 AI 搜索入口累计的近 5.8 万条回答，统计支撑具体论点的引用。出版机构贡献 49% 的支撑引用，品牌自有网站占 14%。",
+      "insight": "将品牌提及和论点旁的支撑引用分别计量，再追踪高贡献的第三方页面。",
+      "published": "2026-12-07",
+      "source_type": "一手研究",
+      "soft_class": "C",
+      "links": [
+        {
+          "text": "Prebid LLM Taskforce",
+          "url": "https://prebid.org/measuring-what-matters-now-from-clicks-to-citations/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-06",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "多语种复测发现，Claude 的品牌首选可随提问语言变化",
+      "summary": "作者在新一轮复测中分别改变提问语言与地点。160 条回答的航空公司对照显示，样本中的推荐随语种变化，改变查询地点未产生可测差异。",
+      "insight": "跨市场复测时分别控制提问语言和所在地区，按语种报告品牌首选。",
+      "published": "2026-12-09",
+      "source_type": "一手研究",
+      "soft_class": "C",
+      "links": [
+        {
+          "text": "Search Engine Journal 作者一手实测",
+          "url": "https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/"
+        }
+      ]
+    }
+  ],
+  "run": {
+    "candidates": 43,
+    "selected": 6,
+    "domestic_ratio": 0.3333,
+    "domestic_ratio_30d": 0.2688,
+    "websearch_calls": 148,
+    "webfetch_calls": 122
+  }
+}
