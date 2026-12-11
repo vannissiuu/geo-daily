@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-11",
+  "status": "normal",
+  "highlights": [
+    "上海合规指引将内容核验、投放留痕和验收边界落到具体条款，品牌委托和服务商交付都需要留证。",
+    "AI 购物与广告的露出出现更多分流入口。豆包品牌访谈关注商品卡露出，ChatGPT 广告新增品牌问答，两个入口都可单独测量。",
+    "Google 的 GA4 报表可按地区和设备检查生成式搜索引流。同题样本仍有大量自然前十之外的引用，适合另建引用监测。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-11-01",
+      "category": "行业政策",
+      "region": "国内",
+      "title": "上海公开商业营销 GEO 合规指引，明确内容真实性与验收边界",
+      "summary": "上海市市场监管局 12 月 9 日公开《合规指引（2026版）》，通知落款 12 月 4 日。指引禁止编造评价、排名和权威信源，禁止以虚假投放形成的位次或引用作为收费、验收依据，并明确广告标识与内容留痕要求。",
+      "insight": "把信源授权、审校记录和采样证据列入交付清单，复核合同中的位次承诺和验收条款。",
+      "published": "2026-12-09",
+      "links": [
+        {
+          "text": "上海市市场监督管理局",
+          "url": "https://scjgj.sh.gov.cn/210/20261209/2c984ad6a21a8c5901a258c51c284b1a.html"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-11-02",
+      "category": "平台动态",
+      "platform": "ChatGPT",
+      "platform_topic": "广告与商业化",
+      "region": "海外",
+      "title": "ChatGPT 广告新增品牌智能体问答入口，广告仍可直达品牌网站",
+      "summary": "据 Search Engine Roundtable 回读的广告主通知，符合条件的转化广告可绑定已发布的品牌智能体。用户可点广告下方按钮向品牌提问，也可点广告访问网站。通知同时披露品牌智能体分享链接，以及通过 Ads Manager 插件配置商品数据源。",
+      "insight": "分别记录广告点站和品牌问答的表现，并复核智能体回答与商品数据源中的事实是否一致。",
+      "published": "2026-12-10",
+      "links": [
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-11-03",
+      "category": "平台动态",
+      "platform": "Google",
+      "platform_topic": "测量与数据",
+      "region": "海外",
+      "title": "Google Analytics 新增生成式搜索页面报表",
+      "summary": "Google 12 月 10 日宣布，关联 Search Console 后，Google Analytics 可查看 AI Overviews 与 AI Mode 的页面级自然曝光、点击和点击率，并按国家和设备拆分。报表沿用 Search Console 的指标定义。",
+      "insight": "用 GA4 按页面、国家和设备检查 AI 搜索表现，再用站内行为数据评估访问后的转化。",
+      "published": "2026-12-10",
+      "links": [
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html"
+        },
+        {
+          "text": "Google Analytics 官方报表说明",
+          "url": "https://support.google.com/analytics/answer/19061024?hl=en"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-11-04",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "豆包购物品牌访谈发现，部分受访品牌开始单独衡量商品卡露出",
+      "summary": "剁椒 Spicy 走访十余个品牌和服务商，发现多家关注 GEO 的品牌已把“出卡率”用作露出指标。媒体对服饰、美妆、茶饮进行多轮提问后发现，部分被首推或获商品卡的品牌称此前未系统开展 GEO。",
+      "insight": "把商品卡露出、链接成交和文本提及分别记录，保留店铺经营数据以辅助解释变化。",
+      "published": "2026-12-10",
+      "links": [
+        {
+          "text": "剁椒 Spicy／人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6507898.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-11-05",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "400 个美国搜索问题实测，Google AI 两种入口的多数引用在自然前十之外",
+      "summary": "GeoGen 用 400 个非品牌高意图问题测试美国英语桌面搜索，记录 5,004 次引用。按报告中可比较的 URL 样本，AI Overviews 有 74.9%、AI Mode 有 94.1% 未进入同题自然结果前十。研究未纳入本地、导航或新闻查询。",
+      "insight": "对同一问题分别记录自然排名与两个 AI 入口的引用链接，单独看前十以外的信源。",
+      "published": "2026-12-07",
+      "links": [
+        {
+          "text": "GeoGen 一手研究",
+          "url": "https://geogen.io/reports/how-ai-answers-are-built-2026"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    },
+    {
+      "id": "2026-12-11-06",
+      "category": "平台动态",
+      "platform": "Meta AI",
+      "platform_topic": "购物与交易",
+      "region": "海外",
+      "title": "Meta AI 的 Muse 登陆韩国，接入当地电商、时尚与旅行伙伴",
+      "summary": "韩联社报道，Meta 12 月 10 日在韩国推出 Muse，可协助购物、跟踪降价及预订。当地合作方包括电商 Gmarket、时尚平台 Musinsa、旅行平台 Myrealtrip 和租车服务 Socar。",
+      "insight": "将韩国单列为购物助手评估市场，检查自家商品和服务是否出现在当地合作渠道的查询结果中。",
+      "published": "2026-12-10",
+      "links": [
+        {
+          "text": "韩联社",
+          "url": "https://en.yna.co.kr/view/AEN20261210011100320"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    }
+  ],
+  "run": {
+    "candidates": 38,
+    "selected": 6,
+    "domestic_ratio": 0.3333,
+    "domestic_ratio_30d": 0.2796,
+    "websearch_calls": 149,
+    "webfetch_calls": 86
+  }
+}
