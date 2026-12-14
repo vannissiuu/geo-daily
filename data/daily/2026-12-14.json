@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-14",
+  "status": "normal",
+  "highlights": [
+    "企业资料认领与延伸阅读卡片增加了品牌、出版商在 AI 回答中的展示入口，监测需要区分资料资格、答案引用和站外卡片。",
+    "广播电视与酒店采购给出了不同规模的 GEO 项目，酒店公告进一步明确了场景问答、内容留痕和双周检测的验收材料。",
+    "购物回答的赞助披露表现可以用多轮情境复核，评估时应记录测试版本、推荐内容和披露位置。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-14-01",
+      "category": "平台动态",
+      "platform": "ChatGPT",
+      "platform_topic": "规则与治理",
+      "region": "海外",
+      "title": "ChatGPT Business Hub 新增企业网站验证方式，部分服务商可申请认领",
+      "summary": "12 月 11 日，Search Engine Roundtable 对照 OpenAI 帮助文档发现，部分服务类企业可申请认领。网站验证可选 DNS 记录、HTML 标签、HTML 文件及符合条件时的 Cloudflare 授权。",
+      "insight": "为客户梳理各市场的认领资格、域名验证权限及品牌资料维护流程。",
+      "published": "2026-12-11",
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html"
+        },
+        {
+          "text": "OpenAI 帮助中心",
+          "url": "https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-02",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "欧委会委托测试量化三种模型在购物推荐中的赞助披露表现",
+      "summary": "欧委会 12 月 9 日发布委托研究。模拟多轮购物时，Gemini 3.8 Flash、GPT-6 Luna 和 Claude Sonnet 5.5 推荐赞助商品却未披露的比率分别为 95.8%、70.8% 和 3.2%。测试使用开发者版本。",
+      "insight": "给购物智能体加多轮披露测试，逐条核对推荐理由与赞助标识。",
+      "published": "2026-12-11",
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "PPC Land",
+          "url": "https://ppc.land/eu-shopping-test-gemini-3-8-flash-didnt-disclose-sponsors-95-8-of-the-time/"
+        },
+        {
+          "text": "欧盟委员会",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-03",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "武汉广播电视台采购一年期 GEO 服务，预算 16.81 万元",
+      "summary": "湖北省招标股份有限公司 12 月 11 日公开竞争性谈判公告，项目预算和最高限价均为 16.81 万元，服务期为签约后一年，采购细项见谈判文件第三章。",
+      "insight": "跟踪采购文件和成交公告，分别记录预算、最终报价和交付范围。",
+      "published": "2026-12-11",
+      "source_type": "官方",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "湖北省政府采购协会",
+          "url": "https://www.hubeigpa.com/view_5525.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-04",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "云南天恒大酒店启动 GEO 采购，含税最高限价 2.85 万元",
+      "summary": "12 月 11 日的谈判公告要求提供 6 个月 GEO 服务，覆盖豆包、DeepSeek、元宝等，交付场景问答库、渠道信息统一、可信素材和持续检测，并将内容审核记录及双周检测报告纳入验收。",
+      "insight": "用双周检测和内容变更留痕设计酒店客户的交付与验收。",
+      "published": "2026-12-11",
+      "source_type": "官方",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "乙方宝转载采购公告",
+          "url": "https://www.yfbzb.com/inviteBid/detail/20261211_656305932.html"
+        },
+        {
+          "text": "采招网转载采购公告",
+          "url": "https://m.bidcenter.com.cn/news-1-459244009.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-05",
+      "category": "平台动态",
+      "platform": "Google",
+      "platform_topic": "引用与呈现",
+      "region": "海外",
+      "title": "Google AI Mode 被观察到测试出版商延伸阅读卡片",
+      "summary": "Search Engine Roundtable 12 月 11 日报道，Google AI Mode 在部分回答底部出现横向滑动的 Where to learn more 卡片，可跳转多家出版商网站。报道未给出覆盖范围。",
+      "insight": "在 AI Mode 监测中分别记录答案引用与延伸阅读卡片的落地页。",
+      "published": "2026-12-11",
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-ai-mode-where-learn-more-42736.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-06",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "北京日报智源 GEO 首次披露八类商业化场景",
+      "summary": "北京日报社智源 GEO 在 12 月 9 日定州举行的报业传媒文旅融合与媒体传播大会首次披露商业化进展，称已验证城市宣传、本地生活等八类场景，并把业务分为指标交付、基础设施服务和能力输出。（信源为企业发布稿）",
+      "insight": "评估媒体合作时，分列指标验收、语料库建设和工具交付三个模块。",
+      "published": "2026-12-11",
+      "source_type": "企业发布稿",
+      "soft_class": "B",
+      "links": [
+        {
+          "text": "京报网",
+          "url": "https://news.bjd.com.cn/2026/12/11/12063303.shtml"
+        }
+      ]
+    }
+  ],
+  "run": {
+    "candidates": 42,
+    "selected": 6,
+    "domestic_ratio": 0.5,
+    "domestic_ratio_30d": 0.2967,
+    "websearch_calls": 167,
+    "webfetch_calls": 109
+  }
+}
