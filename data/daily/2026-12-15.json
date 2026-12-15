@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-15",
+  "status": "normal",
+  "highlights": [
+    "德国搜索样本显示 AI 摘要覆盖扩大，同等排名页面仍可能少拿点击。跨地区监测要把曝光、引用和引流分别记录。",
+    "国内媒体 GEO 产品把事实核验、内容溯源和引用监测纳入同一交付，武汉广播电视台也更新了在途项目的响应时间。",
+    "AI 可见度讨论向测量倾斜，采样入口改从 API 转到产品端时，历史基线需要单独保留。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-15-01",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "SISTRIX 实测德国 AI Overviews 覆盖 52% 的搜索量",
+      "summary": "SISTRIX 按搜索量加权发现，德国 Google AI Overviews 覆盖率从 2025 年 11 月的 8% 升至 2026 年 11 月的 52%，并以 4,550 个网站数据对比同页、同词、同排名的点击，出现 AI 摘要的一组点击约少 46%。",
+      "insight": "按市场和搜索意图分别记录摘要覆盖、引用和点击，避免用单一点击指标评价 GEO。",
+      "published": "2026-12-10",
+      "source_type": "一手研究",
+      "soft_class": "C",
+      "links": [
+        {
+          "text": "SISTRIX 德文原报告",
+          "url": "https://www.sistrix.de/news/ki-suche-2026/"
+        },
+        {
+          "text": "SISTRIX 英文版",
+          "url": "https://www.sistrix.com/blog/ai-search-2026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-02",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "武汉广播电视台 GEO 项目将响应截止延期至 12 月 17 日",
+      "summary": "湖北省招标股份有限公司 12 月 14 日更正项目 HBT-17125110-2610858，将响应文件提交截止及开启时间从 12 月 15 日 9:30 改至 12 月 17 日 14:30，并同步调整开标评标室。",
+      "insight": "跟进本项目的供应商可按更正后的时间安排响应材料，并以同一项目编号追踪后续结果。",
+      "published": "2026-12-14",
+      "source_type": "官方",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "湖北省政府采购协会更正公告",
+          "url": "https://hubeigpa.com/view_5530.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-03",
+      "category": "新技术",
+      "region": "国内",
+      "title": "潇湘晨报晨视频上线湛卢 GEO 可信信源平台",
+      "summary": "潇湘晨报晨视频 12 月 10 日上线湛卢 GEO，将作者资质和核查记录纳入语料标注，以数字签名和存证支持溯源，并监测引用频次和准确率（信源为企业发布稿）。",
+      "insight": "可参考其交付设计，为内容保留署名、核查及存证记录，并分别量化引用次数和引用准确率。",
+      "published": "2026-12-13",
+      "source_type": "企业发布稿",
+      "soft_class": "B",
+      "links": [
+        {
+          "text": "观媒网转刊潇湘晨报发布稿",
+          "url": "https://guan.media/news/detail_78430.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-04",
+      "category": "新技术",
+      "region": "国内",
+      "title": "潮新闻向政企与品牌方推出 GEO 全链路服务",
+      "summary": "潮新闻 12 月 11 日在浙报集团既有 GEO 平台上发布对外服务，将省市县媒体语料、品牌事实库与诊断、审核、分发和复盘串联（信源为企业发布稿）。",
+      "insight": "对比媒体型 GEO 方案时，可要求演示品牌事实库从入库校对到发布复盘的完整记录。",
+      "published": "2026-12-12",
+      "source_type": "企业发布稿",
+      "soft_class": "B",
+      "links": [
+        {
+          "text": "观媒网转刊潮新闻发布稿",
+          "url": "https://guan.media/news/detail_78150.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-05",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Machine Relations Index 改用 ChatGPT 网页端和 Gemini 应用端采样",
+      "summary": "Machine Relations Index 12 月 14 日版覆盖六个入口的 48,908 次有效回答，并披露从 12 月 12 日起将 ChatGPT 和 Gemini 采样由 API 切换到产品端，对切换前后分别记录。",
+      "insight": "当监测从 API 改为用户入口时应重设基线，按采样路径标记引用指标，避免把采样变化计为优化成效。",
+      "published": "2026-12-14",
+      "source_type": "一手研究",
+      "soft_class": "C",
+      "links": [
+        {
+          "text": "Machine Relations Index 周报",
+          "url": "https://machinerelations.ai/research/machine-relations-index-report-2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-06",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Preferly 分析 14,419 条相关帖子，衡量可见度与工具选择话题占比上升",
+      "summary": "Preferly 对公开论坛讨论分层标注，筛出 14,419 条相关帖子，其中以衡量可见度或工具选择为主题的比例由 2025 年上半年 15.7% 升至 2026 年下半年 27.1%，样本截至 12 月 9 日。",
+      "insight": "产品演示可优先展示可复测的监测方法、题集与工具口径，便于客户核对实际交付。",
+      "published": "2026-12-10",
+      "source_type": "一手研究",
+      "soft_class": "C",
+      "links": [
+        {
+          "text": "Preferly 研究",
+          "url": "https://www.preferly.ai/research/state-of-ai-visibility-2026"
+        }
+      ]
+    }
+  ],
+  "run": {
+    "websearch_calls": 156,
+    "webfetch_calls": 101,
+    "candidates": 65,
+    "selected": 6,
+    "domestic_ratio": 0.5,
+    "domestic_ratio_30d": 0.3093
+  }
+}
