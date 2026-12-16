@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-17",
+  "status": "normal",
+  "highlights": [
+    "国内 GEO 合规开始细化到数据治理、系统安全和服务可信，媒体方案已延伸到具备人工复核的商业品牌评估。",
+    "AI 入口进一步进入系统级问答和跨站购物，品牌监测需要覆盖不同入口、地区和交易阶段。",
+    "Bing 开放过渡期的内容引用控制，Google 将 AI 搜索广告扩至巴西和墨西哥。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-17-01",
+      "title": "中国互联网协会立项两项 GEO 数据安全和服务可信团体标准",
+      "summary": "中国互联网协会于 12 月 15 日公告立项《生成式引擎优化（GEO）数据安全与治理要求》和《生成式引擎优化（GEO）系统安全与服务可信能力要求》。两项均进入制定阶段，公告日起 15 日内可提交立项异议。",
+      "insight": "给 GEO 项目补齐数据来源、处理权限与交付证据，跟踪两项标准的征求意见稿。",
+      "category": "行业政策",
+      "region": "国内",
+      "published": "2026-12-15",
+      "source_type": "官方",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "中国互联网协会立项公告",
+          "url": "https://www.isc.org.cn/article/31434329483243520.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-02",
+      "title": "Bing 站长工具开放临时 AI 引用设置",
+      "summary": "12 月 15 日，Bing 向此前识别出 NoArchive 或 NoCache 的已验证站点开放临时 AI Grounding 设置。站点可在 2027 年 3 月 1 日前锁定允许范围，直至 Bing 重抓识别永久页面级设置，最迟于 2027 年 9 月 30 日失效。",
+      "insight": "盘点站点既有 NoArchive、NoCache 指令，并分别核对临时引用设置与永久页面级策略。",
+      "category": "平台动态",
+      "region": "海外",
+      "platform": "Copilot",
+      "platform_topic": "规则与治理",
+      "published": "2026-12-15",
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html"
+        }
+      ]
+    },
+    {
+      "category": "平台动态",
+      "region": "海外",
+      "platform": "Google",
+      "platform_topic": "广告与商业化",
+      "title": "Google 在巴西和墨西哥扩展 AI Mode 与 AI Overviews 广告",
+      "summary": "Google 全球广告副总裁 Dan Taylor 于 12 月 16 日宣布，向巴西和墨西哥用户扩展 AI Mode 与 AI Overviews 广告。这是此前公布的扩围计划的新进展，公告未给出两地的完整覆盖时间。",
+      "insight": "在巴西和墨西哥的本地查询中分开记录广告、自然引用与商品卡，跟踪新广告位的覆盖变化。",
+      "published": "2026-12-16",
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html"
+        }
+      ],
+      "id": "2026-12-17-03"
+    },
+    {
+      "id": "2026-12-17-04",
+      "title": "千问接入中国版 Apple 智能的 Siri 与视觉智能",
+      "summary": "12 月 15 日，中国版 Apple 智能随系统更新上线，支持用户在 Siri 和视觉智能中调用千问，针对照片、眼前物品等提问。财联社引述阿里方面称，商品查询等复杂任务可跳转千问 App 继续处理。",
+      "insight": "将 Siri 和视觉智能加入千问入口抽测，分别记录系统内回答和跳转后的商品查询结果。",
+      "category": "平台动态",
+      "region": "国内",
+      "platform": "千问",
+      "platform_topic": "引用与呈现",
+      "published": "2026-12-15",
+      "source_type": "官方",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "Apple 中国新闻稿",
+          "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/"
+        },
+        {
+          "text": "财联社报道",
+          "url": "https://finance.eastmoney.com/a/202612153955778636.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-05",
+      "title": "Google 新版 Gemini Agent 在四个市场上线，支持跨站查价",
+      "summary": "Google 12 月 14 日在美国、加拿大、澳大利亚和韩国推出新版 Gemini Agent。它可跨网站研究商品、比较价格和跟踪优惠，也可致电商家确认库存或报价并生成摘要。Google 称，适用商品后续将接入 UCP 结账。",
+      "insight": "在首发市场把商品规格、价格、库存与门店联系方式纳入监测，抽查跨站比价和摘要是否准确。",
+      "category": "平台动态",
+      "region": "海外",
+      "platform": "Google",
+      "platform_topic": "购物与交易",
+      "published": "2026-12-14",
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "links": [
+        {
+          "text": "TechCrunch 首发报道",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/?type=AI"
+        },
+        {
+          "text": "Google 产品公告",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-06",
+      "title": "北京商报深蓝智库与北京日报智源 GEO 推出商业品牌观测平台",
+      "summary": "12 月 16 日，双方发布商业主体影响力智能观测平台，并计划先在北京十大商业品牌优秀案例遴选中试用。深蓝智库提供行业指标与专家复核，智源 GEO 负责从公开数据中抽取信息并进行多维测评（信源为企业发布稿）。",
+      "insight": "对照品牌评估场景，分别设计公开数据来源、模型抽取规则和专家复核口径。",
+      "category": "新技术",
+      "secondary_category": "市场动态",
+      "region": "国内",
+      "published": "2026-12-16",
+      "source_type": "企业发布稿",
+      "soft_class": "B",
+      "links": [
+        {
+          "text": "北京商报记者报道（合作方）",
+          "url": "https://xinwen.bjd.com.cn/content/s6b2287a1e4b039a8e2f4e4a1.html"
+        }
+      ]
+    }
+  ],
+  "run": {
+    "websearch_calls": 152,
+    "webfetch_calls": 77,
+    "candidates": 34,
+    "selected": 6,
+    "domestic_ratio": 0.5,
+    "domestic_ratio_30d": 0.3404
+  }
+}
