@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-18",
+  "status": "normal",
+  "highlights": [
+    "金融行业的 GEO 采招已覆盖问答准确性、知识资产、官网结构化改造和监测，瑞众保险成交与财信证券预算提供了实际采购信号。",
+    "媒体可信知识建设开始落实到具体百科词条，Google B2B 样本也呈现官网引用上升、自荐榜单下降，品牌事实资产需持续维护。",
+    "提及率监测须控制问题集与配置；AI 购物推荐研究显示可提取的商品规格事实具有重要作用。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-18-01",
+      "category": "平台动态",
+      "secondary_category": "行业方法论",
+      "platform": "Google",
+      "platform_topic": "引用与呈现",
+      "region": "海外",
+      "title": "Google 搜索负责人回应 AI Overviews 引用变化，自荐榜单在一组 B2B 样本中降至 2%",
+      "summary": "12 月 16 日，Lily Ray 公布 64 个美国软件选型查询的 6 月与 12 月对比，自荐榜单占引用网址比例由 37% 降至 2%，厂商产品页及首页由 12% 升至 45%。Google 搜索工程副总裁 Rajan Patel 确认年内曾多次改善该体验，未披露具体规则。",
+      "insight": "分开跟踪品牌官网和第三方选型文章的引用，复测自荐榜单的边际收益。",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html"
+        },
+        {
+          "text": "Backlinking 对 64 个查询样本的报道",
+          "url": "https://backlinking.com/news/ai-overview-citations-shift-from-self-ranking-lists-in-64-searches/"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-18-02",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "瑞众保险 GEO 服务采购公布成交结果，北京语言大学以 88 万元成交",
+      "summary": "12 月 15 日公开转载的成交公告显示，北京语言大学以 88 万元成交瑞众保险 GEO 项目。范围包含品牌语料、语义关键词、官网 AI 可读性与结构化数据改造、效果诊断监测、数据安全合规及策略培训，指标涉及引用提及率与正向推荐率。",
+      "insight": "保险客户方案可按语料、官网改造、监测及合规培训拆分交付和验收。",
+      "published": "2026-12-15",
+      "links": [
+        {
+          "text": "立达标讯转载成交公告正文",
+          "url": "https://www.arrbid.com/biddetail/2026-3145C9740F024FF2AB49D8BDAAFAE838.html"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-18-03",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "北京日报智源 GEO 首批加入百度百科可信知识共建联盟",
+      "summary": "12 月 17 日，北京日报智源 GEO 加入百度百科知源·可信知识共建联盟。双方以西兴隆街为联合验证词条，百度百科上线北京日报联合权威标识，京报百科同步发布专题，后续围绕街区开展 GEO 可见度优化。（信源为企业发布稿）",
+      "insight": "把媒体核验、百科实体与地域知识关联起来，分别监测词条收录和 AI 答案引用。",
+      "published": "2026-12-17",
+      "links": [
+        {
+          "text": "北京日报客户端",
+          "url": "https://xinwen.bjd.com.cn/content/s6b23e94de4b039a8e2f4f07a.html"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B"
+    },
+    {
+      "id": "2026-12-18-04",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Ranqo 预印本量化 GEO 提及率中的品牌差异与问题集噪声",
+      "summary": "12 月 13 日，Ranqo 研究者发布预印本，基于 96 个买家问题、2,016 条 Claude 回答及七种配置。研究估计品牌差异解释 51.4% 的波动，品牌与问题适配解释 29.6%；在 20 题的设定下，20% 至 40% 提及率品牌约需变化 18.1 个百分点才可辨认。",
+      "insight": "固定问题集、模型及提示配置，为阶段性提及率变化附上不确定性区间。",
+      "published": "2026-12-13",
+      "links": [
+        {
+          "text": "arXiv 预印本",
+          "url": "https://arxiv.org/abs/2612.20318"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    },
+    {
+      "id": "2026-12-18-05",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "财信证券启动一年期 GEO 服务采购，含税预算 50 万元",
+      "summary": "12 月 15 日公开转载的竞争性磋商公告拟选一家服务商，期限一年，含税预算 50 万元。服务包括主流生成式 AI 平台的品牌、证券服务及同业相关问答准确性与可见度优化。供应商需有近三年金融类 GEO 实施案例，响应截止 12 月 28 日 14:30。",
+      "insight": "金融 GEO 投标需准备行业案例证明，同时给出品牌及同业问答准确性基线。",
+      "published": "2026-12-15",
+      "links": [
+        {
+          "text": "乙方宝转载采购公告正文",
+          "url": "https://www.yfbzb.com/inviteBid/detail/20261215_657524120.html"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-18-06",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "ReFiBuy 分析 Amazon Alexa 购物推荐解释，42.2% 以产品规格事实为首要理由",
+      "summary": "12 月 16 日，ReFiBuy 发布约 1,000 万次购物提示的研究，覆盖约 3,620 万条商品推荐解释。42.2% 的解释主理由为包装内容、材质、尺寸或成分等规格事实，风格、用途多样性、送礼等品牌文案主题合计 4.8%。",
+      "insight": "将产品规格和套装清单整理成可抓取结构化事实，再测 AI 购物推荐理由。",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "text": "ReFiBuy 一手研究",
+          "url": "https://refibuy.ai/research/alexa-for-shopping-10m-prompt-study"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    }
+  ],
+  "run": {
+    "candidates": 50,
+    "selected": 6,
+    "domestic_ratio": 0.5,
+    "domestic_ratio_30d": 0.3608,
+    "websearch_calls": 155,
+    "webfetch_calls": 96
+  }
+}
