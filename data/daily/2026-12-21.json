@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-21",
+  "status": "normal",
+  "highlights": [
+    "GEO 的买方验收进一步细化到产业词、平台及正向率，品牌方采购和地方媒体交付均在走向可复核指标。",
+    "城市媒体从单体语料治理扩展到跨地区可信信源协作，区域 GEO 服务的语料供给方式正在变化。",
+    "AI 推荐的广告披露受到国会监督，代理对站点的真实任务完成情况也开始进入 GEO 产品诊断。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-21-01",
+      "category": "行业政策",
+      "region": "海外",
+      "title": "美国 15 名议员要求六家 AI 企业说明隐性广告与推荐影响",
+      "summary": "12 月 17 日，美国国会两院 15 名议员向 Anthropic、Google、Meta、Microsoft、OpenAI 等六家公司发函，询问赞助内容的披露方式、广告商能否影响 AI 推荐及个人信息保护，要求 30 天内回应。",
+      "insight": "建立商业推荐的披露与授权记录，提前准备自然回答与广告展示的独立验收证据。",
+      "published": "2026-12-17",
+      "links": [
+        {
+          "text": "美国众议员 Kevin Mullin 官方公告",
+          "url": "https://kevinmullin.house.gov/2026/12/17/lawmakers-demand-answers-from-leading-ai-companies-on-hidden-advertising-in-ai-chatbots/"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-21-02",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "澳柯玛启动 AI 搜索 GEO 推广采购，公开摘要涉及五平台七类产业词",
+      "summary": "12 月 16 日公开转载的澳柯玛招标公告采购一套 GEO 优化推广服务，报名截至 12 月 23 日 9 时、开标为 12 月 24 日 9 时。项目公开摘要显示拟运行半年，覆盖五个 AI 问答平台与七类产业词，按提及率、正向率考核。",
+      "insight": "面向家电品牌可按产业词与平台建立交付矩阵，把双季度提及率和正向率纳入验收。",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "text": "千里马招标网公开采购公告转载",
+          "url": "https://www.qianlima.com/bid-657990227.html"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-21-03",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "29 家城市网媒联合启动百城权威可信信源协作平台",
+      "summary": "12 月 18 日，广州中国城市网媒 GEO 协同生态大会上，中国宁波网、大洋网、深圳新闻网等 29 家城市网媒共同发起百城权威可信信源协作平台，计划开展内容共建、信源互认和跨区域传播联动。（信源为企业发布稿）",
+      "insight": "区域客户可按媒体协作范围设计可信信源组合，分别监测各地权威内容进入问答的情况。",
+      "published": "2026-12-19",
+      "links": [
+        {
+          "text": "中国宁波网",
+          "url": "https://news.cnnb.com.cn/system/2026/12/19/030845417.shtml"
+        },
+        {
+          "text": "广州日报大洋网",
+          "url": "https://news.dayoo.com/guangzhou/202612/18/139995_55035098.htm"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B"
+    },
+    {
+      "id": "2026-12-21-04",
+      "category": "新技术",
+      "region": "海外",
+      "title": "Peec AI 推出站点 Agent 就绪度分级及任务模拟测试",
+      "summary": "Peec AI 12 月 17 日发布新版产品能力，为站点提供从可访问到可交易的五级就绪度检查，并以测试版任务模拟追踪 Claude Code、Codex 等的任务完成情况、步骤及阻碍页面，接入 Search Console 后展示 Google AI 搜索点击。（信源为企业发布稿）",
+      "insight": "把网站可访问、可读取及任务完成测试接入诊断，定位推荐前后智能体在哪些页面受阻。",
+      "published": "2026-12-17",
+      "links": [
+        {
+          "text": "Peec AI 产品负责人发布",
+          "url": "https://peec.ai/blog/new-navigation-agent-experience"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B"
+    },
+    {
+      "id": "2026-12-21-05",
+      "category": "新技术",
+      "region": "国内",
+      "title": "郑州日报社上线中原可信 GEO 服务平台",
+      "summary": "12 月 18 日，郑州日报社技术中心研发的中原可信 GEO 服务平台上线，将自有报道、图片及政策解读转为结构化语料，面向文旅、教育等客户提供三档产品包，业务覆盖诊断、建设、发布和复评，并在豆包、元宝、DeepSeek 等入口验证。（信源为企业发布稿）",
+      "insight": "可参照地方媒体产品化路径，建立本地可信语料库、分平台诊断和可验收复评流程。",
+      "published": "2026-12-18",
+      "links": [
+        {
+          "text": "正观新闻（郑州日报社）",
+          "url": "https://zhengguannews.cn/news/514021.html"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B"
+    },
+    {
+      "id": "2026-12-21-06",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Cloudflare 年度监测显示搜索爬虫占验证机器人请求比例升至 18.5%",
+      "summary": "Cloudflare 12 月 16 日发布年度网络监测报告，Google 在验证机器人流量中的份额由 1 月 37% 降至 26%；11 月搜索类爬虫占验证机器人请求 18.5%，AI 训练爬虫占 17.5%。数据来自 Cloudflare 网络。",
+      "insight": "站点日志分开统计搜索、AI 训练和代理抓取，结合可引用页面与实际引荐数据诊断。",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "text": "Cloudflare 年度报告公告",
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-publishes-top-internet-trends-for-2026/"
+        },
+        {
+          "text": "Search Engine Journal 报道",
+          "url": "https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    }
+  ],
+  "run": {
+    "candidates": 45,
+    "selected": 6,
+    "domestic_ratio": 0.5,
+    "domestic_ratio_30d": 0.3689,
+    "websearch_calls": 167,
+    "webfetch_calls": 114
+  }
+}
