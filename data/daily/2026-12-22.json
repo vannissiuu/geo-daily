@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-22",
+  "status": "normal",
+  "highlights": [
+    "汽车GEO的业务要求开始直接落在跨语言官方事实和购车问题链上，奇瑞新采购与Comscore购车研究均表明应把品牌问答、官网引用和高意向触点纳入交付。",
+    "企业采购从泛曝光走向合同化考核，习酒年度中标为百万级，酒店项目已把核心问题、提及率与月度复盘设为验收口径。",
+    "AI检索与商业化规则继续分化，Perplexity加强及时索引与可信源排序，ChatGPT明确敏感问题的付费广告展示边界。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-22-01",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "奇瑞 FREELANDER 招标海外 GEO 代理服务，明确官网引用与多语言事实语料要求",
+      "summary": "12月21日公开采购公告显示，奇瑞控股集团拟采购FREELANDER 2027年1至3月海外GEO代理服务，涵盖搜索与AI监测、官方事实及多语言语料、信源建设与纠偏。要求投标方近两年GEO相关业绩收入不少于100万元，并有海外大型GEO/SEO案例，报名截至12月28日15时。",
+      "insight": "将官网引用、跨语言事实一致性和纠偏纳入汽车出海GEO方案，准备海外执行案例。",
+      "published": "2026-12-21",
+      "links": [
+        {
+          "text": "车辆招标网公开采购公告",
+          "url": "https://www.cheliangzhaobiao.com/news-63e6ccbd39cfe4c92cac07cde9f1437b/"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-22-02",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Comscore：美国汽车购车意向样本中79%在采取行动前使用AI",
+      "summary": "Comscore 12月21日发布三季度报告，观察2026年1至9月美国桌面端12个AI平台、32个汽车品牌和71个汽车网站。使用搜索或AI且采取购车意向行动的用户中，54%同时使用AI与搜索、25%仅用AI；9月ChatGPT在美国桌面和移动端独立访客达1.17亿。",
+      "insight": "结合AI与搜索触点覆盖购车决策链，分层测量品牌推荐、车型提及和高意向问题。",
+      "published": "2026-12-21",
+      "links": [
+        {
+          "text": "Comscore 报告发布及研究口径",
+          "url": "https://www.comscore.com/insights/press-releases/ai-reshapes-how-consumers-search-shop-and-decide-comscore-finds"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C",
+      "secondary_category": "市场动态"
+    },
+    {
+      "id": "2026-12-22-03",
+      "category": "平台动态",
+      "platform": "Perplexity",
+      "platform_topic": "检索与收录",
+      "region": "海外",
+      "title": "Perplexity 更新 Search API，扩大实时索引并提高原始可信信源权重",
+      "summary": "12月21日Perplexity公布搜索API升级，在线索引扩至1000亿文档，新抓取页面可在数分钟内入索引；官方内部评估中，原始信源优先及反垃圾重训使前10条结果高可信文档增加72%、低可信文档减少48%，证据片段长度缩减70%。",
+      "insight": "用搜索API单独监控索引时效、可信源占比和可抽取证据，持续复核其与终端回答的关联。",
+      "published": "2026-12-21",
+      "links": [
+        {
+          "text": "Perplexity 官方技术公告",
+          "url": "https://www.perplexity.ai/en-GB/hub/blog/improving-perplexity-search-api"
+        },
+        {
+          "text": "Perplexity 官方开发者发布",
+          "url": "https://community.perplexity.ai/t/today-we-re-releasing-improvements-to-the-perplexity-search-api-resulting-in-faster-and-more-accurate-search/7132"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-22-04",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "贵州习酒年度 GEO 采购公布109万元中标结果",
+      "summary": "12月18日贵州习酒2026—2027年GEO服务采购项目的中标结果公示显示，侠客行（上海）广告有限公司中标金额109万元；项目12月4日线上开标，公示期12月18日至21日。公开页面的详细服务范围仍需采购附件核实。",
+      "insight": "追踪酒类品牌的年度GEO采购与实际中标金额，完善品牌客户预算及招投标案例库。",
+      "published": "2026-12-18",
+      "links": [
+        {
+          "text": "乙方宝公开中标结果转载",
+          "url": "https://www.yfbzb.com/winbid/detail/20261218_658611153.html"
+        },
+        {
+          "text": "千里马招标网同项目公示",
+          "url": "https://www.qianlima.com/bid-658611153.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-22-05",
+      "category": "平台动态",
+      "platform": "ChatGPT",
+      "platform_topic": "广告与商业化",
+      "region": "海外",
+      "title": "ChatGPT 广告政策 v1.8 明确敏感健康、法律及财务话题的广告限制",
+      "summary": "OpenAI 12月21日更新广告政策，明确敏感医疗、法律和财务问题即使以一般性方式讨论也适用广告展示保护措施，涉及严重疾病、驱逐或拘留、债务困难等场景；同时禁止广告主开户审核时使用Instagram网址。",
+      "insight": "为医疗、金融、法律客户区分自然答案可见度与付费广告机会，按问题语境评估投放资格。",
+      "published": "2026-12-21",
+      "links": [
+        {
+          "text": "OpenAI 官方广告政策",
+          "url": "https://openai.com/policies/ad-policies/"
+        },
+        {
+          "text": "Search Engine Roundtable 当日报道",
+          "url": "https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-22-06",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "北京山西大厦采购一年期 GEO 服务，设12个核心场景及提及率考核",
+      "summary": "12月17日北京山西大厦采购公告显示，年度GEO包覆盖5大AI平台、10个搜索入口、12个核心AI搜索场景及750至1000项内容资产，按月监测提及率、排名率，并要求低于30%提及率的场景优化后达30%以上，基于双方书面确认的问题考核。",
+      "insight": "把问题集锁定、提及率基线、月度复测及过程数据归属作为酒店GEO项目交付条款。",
+      "published": "2026-12-17",
+      "links": [
+        {
+          "text": "立达标讯公开采购公告",
+          "url": "https://www.arrbid.com/biddetail/2026-10915333E1D04E0AA34B796159336AC2.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    }
+  ],
+  "run": {
+    "candidates": 51,
+    "selected": 6,
+    "domestic_ratio": 0.5,
+    "domestic_ratio_30d": 0.3761,
+    "websearch_calls": 167,
+    "webfetch_calls": 94
+  }
+}
