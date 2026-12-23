@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-23",
+  "status": "normal",
+  "highlights": [
+    "Google AI广告据报道拟向回答内部的对话式赞助区演进，同时探索无点击的后续购买归因。",
+    "汽车官网配置内容可读性与引用量关系获得对照实测，另有近2.1亿次提问运行分析显示产品页引用份额上升，为网页结构整改和量化监测提供依据。",
+    "国内媒体GEO走向实际采购与区域协同，武汉广电披露腾讯云成交金额，安徽16市党报共建可信联盟，湖南红网与百度签署GEO合作。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-23-01",
+      "category": "平台动态",
+      "platform": "Google",
+      "platform_topic": "广告与商业化",
+      "region": "海外",
+      "title": "Google 据报道筹备在 AI 回答中测试 Intentional Discovery 对话式广告",
+      "summary": "12月22日Search Engine Roundtable报道，据《华尔街日报》获得的文件，Google计划测试在AI Overviews和AI Mode答案内展示含Gemini商品适配解释及后续问题的赞助区，并探索无点击后购买归因及AI搜索广告与传统搜索表现对比。",
+      "insight": "关注自然引用与付费答案的展示边界，并提前规划对话式广告及无点击转化的独立监测指标。",
+      "published": "2026-12-22",
+      "links": [
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html"
+        },
+        {
+          "text": "PYMNTS",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/googles-ai-answers-eat-into-advertising-revenue/"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-23-02",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Seer 汽车官网实测：车型配置从弹窗移入 HTML 后，Perplexity 与 ChatGPT 引用率上升",
+      "summary": "12月21日Seer发布单一汽车客户测试，跟踪35个购车问题并设未修改车型页作对照；上线13天后，18个车型相关问题中Perplexity答案引用车型页的比例由13%升至72%，ChatGPT由14%升至44%。Google AI Overviews对专门规格页的引用率也上升。",
+      "insight": "汽车GEO应核查配置表是否能在初始HTML中读取，并对照未整改车型持续测量引用率和用户行为。",
+      "published": "2026-12-21",
+      "links": [
+        {
+          "text": "Seer Interactive 一手实测",
+          "url": "https://www.seerinteractive.com/insights/hidden-content-ai-citations"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    },
+    {
+      "id": "2026-12-23-03",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Growth Memo 分析近2.1亿次提问运行：产品页在三大 AI 引用中的份额上升",
+      "summary": "12月21日的分析基于HubSpot AI Search Sensor 5至9月近2.1亿次提问运行。对比7月6日至8月2日与8月17日至9月13日，ChatGPT产品页在已分类品牌关联引用中的份额由22%升至39%，Gemini由18%升至24%，Perplexity由15%升至22%。",
+      "insight": "客户诊断可同时跟踪每答案链接数、品牌提及率和引用页面类型份额，识别引用波动来自平台还是站点。",
+      "published": "2026-12-21",
+      "links": [
+        {
+          "text": "Growth Memo 一手数据分析",
+          "url": "https://www.growth-memo.com/p/citation-churn"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    },
+    {
+      "id": "2026-12-23-04",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "武汉广播电视台 GEO 采购成交，腾讯云以16.4049万元获得一年期项目",
+      "summary": "湖北省政府采购协会12月21日发布采购代理机构成交公告，武汉广播电视台GEO项目于12月17日评审，预算及最高限价16.81万元，成交方为腾讯云计算（北京）有限责任公司，成交金额16.4049万元，服务期自签约起1年。",
+      "insight": "将广电媒体GEO列入行业客户跟进，复盘一年期项目报价、媒体信源治理能力及竞争对手的交付范围。",
+      "published": "2026-12-21",
+      "links": [
+        {
+          "text": "湖北省政府采购协会采购代理机构公告",
+          "url": "https://www.hubeigpa.com/view_5614.html"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-23-05",
+      "category": "市场动态",
+      "secondary_category": "新技术",
+      "region": "国内",
+      "title": "安徽日报联合16市党报启动可信 GEO 联盟，安徽党媒云3.0推出 GEO 服务",
+      "summary": "12月20日安徽日报报业集团与全省16市党报（传媒中心）启动联盟建设，拟统一标准、共用技术平台、协同分发与监测纠偏；同时发布安徽党媒云3.0并向入驻单位提供GEO传播服务，与360、传播大脑、科大讯飞等分别签署大皖信源生态合作。（信源为企业发布稿）",
+      "insight": "区域GEO合作可对接省级联盟及地市媒体，围绕统一事实口径、核验机制和纠偏监测设计共用交付。",
+      "published": "2026-12-21",
+      "links": [
+        {
+          "text": "观媒网转载大皖Plus客户端发布稿",
+          "url": "https://guan.media/news/detail_80770.html?from=articlepage"
+        },
+        {
+          "text": "观媒网转载传播大脑发布稿",
+          "url": "https://guan.media/news/detail_80758.html"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B"
+    },
+    {
+      "id": "2026-12-23-06",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "湖南红网与百度签署战略合作协议，联合建设 GEO 传播服务平台",
+      "summary": "12月18日湖南红网与北京百度网讯在湖南科技大学签署战略合作协议，计划共建GEO传播服务平台，整合红网省市县权威信源、内容审核与百度大模型及数据治理能力；红网称其语料库可回溯原文及文号。（信源为企业发布稿）",
+      "insight": "将主流媒体供给、可溯源语料与平台技术合作纳入服务商生态分析，区分签约能力和实际引用效果。",
+      "published": "2026-12-18",
+      "links": [
+        {
+          "text": "红网时刻新闻发布方稿",
+          "url": "https://hn.rednet.cn/m/content/646056/52/16584177.html"
+        },
+        {
+          "text": "观媒网转载红网报道",
+          "url": "https://guan.media/news/detail_80412.html?from=articlepage"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B"
+    }
+  ],
+  "run": {
+    "candidates": 57,
+    "selected": 6,
+    "domestic_ratio": 0.5,
+    "domestic_ratio_30d": 0.3853,
+    "websearch_calls": 165,
+    "webfetch_calls": 89
+  }
+}
