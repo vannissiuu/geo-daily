@@ -1,0 +1,3167 @@
+{
+  "date": "2026-12-24",
+  "window": [
+    "2026-12-19",
+    "2026-12-24"
+  ],
+  "candidates": [
+    {
+      "title": "Google Merchant Center 代理版新增 AI Insights 客户对标页面",
+      "url": "https://ppc.land/google-shows-agencies-which-clients-trail-rivals-in-ai-search/",
+      "source": "PPC Land 报道",
+      "published": "2026-12-23",
+      "event_date": "2026-12-23",
+      "region": "海外",
+      "category_guess": "平台动态",
+      "soft_class": "无",
+      "decision": "selected",
+      "entry_id": "2026-12-24-01",
+      "found_via": "固定入口 PPC Land / A 补搜",
+      "geo_relevance": "0A(b)：平台代理工具直接提供可用于GEO交付的自然AI展示和竞品声量测量数据。",
+      "category_reason": "03 3A：被优化平台直接提供AI答案曝光测量及多客户对标，主类平台动态，测量与数据。",
+      "note": "12/23首次由PPC News Feed披露并被PPC Land报道，官方帮助页已核；12/7还无该条，实际功能上线日未知。本次按新披露机制记录。基础报告仅5国英文，代理功能覆盖尚未明示；12/15至12/23缺竞品数据口径由100%改横线。",
+      "also_reported_by": [
+        "https://support.google.com/merchants/answer/16580507",
+        "https://support.google.com/merchants/answer/17200695"
+      ]
+    },
+    {
+      "title": "《大西洋月刊》与 ProRata 合作推出广告主 AI 可见度服务",
+      "url": "https://businessofgtm.com/articles/atlantic-prorata-ai-answers-branded-content",
+      "source": "Business of GTM 报道",
+      "published": "2026-12-22",
+      "event_date": "2026-12-22",
+      "region": "海外",
+      "category_guess": "新技术",
+      "soft_class": "无",
+      "decision": "selected",
+      "entry_id": "2026-12-24-02",
+      "found_via": "SER 12/23汇总 / B 补搜及换源",
+      "geo_relevance": "0A(a)(b)(c)：媒体面向广告主推出使赞助内容进入AI回答的可见度服务，直接涉及GEO供给与商业内容采信。",
+      "category_reason": "03 1.5：核心增量为媒体推出GEO产品服务，归新技术；明确与ProRata合作开发，副类市场动态。",
+      "note": "Adweek原始报道工具无法打开，改用12/22 Business of GTM及12/23 SER正文，均转述采访，作者预测Google将加强滥用政策并非平台公告。测试品牌、素材及未来推介核实，未披露引用增量。",
+      "also_reported_by": [
+        "https://www.seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html"
+      ]
+    },
+    {
+      "title": "Similarweb 监测：ChatGPT 广告主增至逾18万，美国周活跃广告主增长趋缓",
+      "url": "https://www.similarweb.com/blog/marketing/advertising/chatgpt-ad-stats//",
+      "source": "Similarweb 一手监测研究",
+      "published": "2026-12-20",
+      "event_date": "2026-12-20",
+      "region": "海外",
+      "category_guess": "行业方法论",
+      "soft_class": "C",
+      "decision": "selected",
+      "entry_id": "2026-12-24-03",
+      "found_via": "SER汇总 / A、C补搜及一手源回开",
+      "geo_relevance": "0A(b)(c)：量化ChatGPT广告主规模、留存及点击，为付费AI回答曝光监测和商业化投入评估提供数据。",
+      "category_reason": "03 1.5：第三方一手监测有可复核样本口径、指标定义和数据，归行业方法论；广告主规模增长反映市场采用度，副类市场动态。",
+      "note": "统计期3/30–12/5，Free和Go档、全球；按观察到广告的不同广告主名计数，非平台官方广告账户数；12/5为部分月，11/30为181040；CTR为独立采集链路估算的方向性指标。",
+      "also_reported_by": []
+    },
+    {
+      "title": "SmartRanking 监测68个网站：Google AI 搜索点击率中位数为2.57%",
+      "url": "https://smartranking.nl/onderzoek-ai-ctr-google/",
+      "source": "SmartRanking 荷兰语一手研究",
+      "published": "2026-12-22",
+      "event_date": "2026-12-22",
+      "region": "海外",
+      "category_guess": "行业方法论",
+      "soft_class": "C",
+      "decision": "selected",
+      "entry_id": "2026-12-24-04",
+      "found_via": "SER汇总 / D方法论补搜",
+      "geo_relevance": "0A(a)(b)：基于Google Search Console计量AI答案展示与转至网页点击，给GEO效果衡量提供一手分层基准。",
+      "category_reason": "03 1.5：有样本、期间、分母、局限与分层结果的一手实测，归行业方法论。",
+      "note": "荷兰语页面最后更新12/22，英文版12/21；主要荷兰客户站点，65M展示，68站，每站至少20000 AI展示门槛；总体为逐站中位数，不能代表全球或单一AI功能。",
+      "also_reported_by": [
+        "https://smartranking.nl/en/research-ai-ctr-google/"
+      ]
+    },
+    {
+      "title": "Google Search Console 未公开 MCP 端点",
+      "url": "https://www.seroundtable.com/google-search-console-mcp-42834.html",
+      "source": "www.seroundtable.com",
+      "published": "2026-12-22",
+      "region": "海外",
+      "category_guess": "平台动态",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "其他",
+      "note": "12/22报道、12/21测试可查AI点击，但此前已有数周观察、初次上线无法核实，平台未正式宣布；Dataconomy失败后换SER。",
+      "found_via": "A 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "Ahrefs AI购物助手推荐产品指南",
+      "url": "https://ahrefs.com/blog/ai-shopping/",
+      "source": "ahrefs.com",
+      "published": "2026-12-22",
+      "region": "海外",
+      "category_guess": "行业方法论",
+      "soft_class": "C",
+      "decision": "rejected",
+      "reject_reason": "长青文",
+      "note": "一条耳机问题在五个平台美国退出登录的示例；主要为长期优化指南、汇总既往研究，缺充分新独立规模化实测。",
+      "found_via": "D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "Google AI回答广告测试",
+      "url": "https://ppc.land/googles-ai-answers-earn-fewer-ad-clicks-now-it-wants-credit-for-a-glance/",
+      "source": "ppc.land",
+      "published": "2026-12-23",
+      "region": "海外",
+      "category_guess": "平台动态",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "重复(历史)",
+      "note": "12/21 WSJ披露同一Intentional Discovery测试，12/23日报已收。",
+      "found_via": "A 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "Floyi 2026主题权威与AI引用报告",
+      "url": "https://floyi.com/research/topical-authority-report/",
+      "source": "floyi.com",
+      "published": "2026-09-02",
+      "region": "海外",
+      "category_guess": "行业方法论",
+      "soft_class": "C",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "原报告最后更新9/2，12月搜索出现不代表新发布。",
+      "found_via": "D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "Bing AI Mode引用卡片跳转Bing搜索结果",
+      "url": "https://searchenginewatch.com/bing-ai-mode-citation-cards-now-link-back-to-bing-search-results/",
+      "source": "searchenginewatch.com",
+      "published": "未知",
+      "region": "海外",
+      "category_guess": "平台动态",
+      "soft_class": "未分级",
+      "decision": "unverified",
+      "reject_reason": "疑似不可访问",
+      "note": "原文工具失败，按功能短语换搜返回同站及旧SER UI报道，无可核新出处。",
+      "found_via": "A 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "Bing AI Overview商品轮播广告",
+      "url": "https://searchenginewatch.com/bing-ai-overview-gains-product-carousel-ads/",
+      "source": "searchenginewatch.com",
+      "published": "未知",
+      "region": "海外",
+      "category_guess": "平台动态",
+      "soft_class": "未分级",
+      "decision": "unverified",
+      "reject_reason": "疑似不可访问",
+      "note": "SEW不可读；换搜Marxx指向11/30，未确认新轮播。",
+      "found_via": "A 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "EFF Just the Links 屏蔽AI搜索摘要",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "source": "arstechnica.com",
+      "published": "2026-12-21",
+      "region": "海外",
+      "category_guess": "舆情",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "Ars正文指出扩展12/14发布、公开信12/17；12/21为转述，未有新重要动作。",
+      "found_via": "B 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "Google学校AI关闭选择与10亿美元和解",
+      "url": "https://www.techradar.com/ai-platforms-assistants/google-agrees-to-pay-a-record-usd1-billion-and-let-schools-turn-off-ai-in-search-but-why-cant-the-rest-of-us-do-the-same",
+      "source": "www.techradar.com",
+      "published": "未知",
+      "region": "海外",
+      "category_guess": "行业政策",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "交叉读Ars，EFF公开信12/17及早前和解，未检得窗口内新监管措施。",
+      "found_via": "B 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "Directive 与 Searchable 为B2B客户提供AI可见度洞察",
+      "url": "https://www.martechcube.com/directive-and-searchable-to-bring-ai-visibility-insights-to-its-b2b-clients/",
+      "source": "www.martechcube.com",
+      "published": "未知",
+      "region": "海外",
+      "category_guess": "市场动态",
+      "soft_class": "未分级",
+      "decision": "unverified",
+      "reject_reason": "疑似不可访问",
+      "note": "工具不可读；双方名称及12月时间换搜仍无可核新发布日。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "Meta Muse购物与广告定向",
+      "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+      "source": "www.axios.com",
+      "published": "2026-12-19",
+      "region": "海外",
+      "category_guess": "平台动态",
+      "soft_class": "未分级",
+      "decision": "rejected",
+      "reject_reason": "与GEO无关",
+      "note": "搜索摘要讨论站外广告定向及隐私，未见新AI回答内品牌呈现机制。",
+      "found_via": "A 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "Cloudflare自有站点加速crawl请求",
+      "url": "https://developers.cloudflare.com/changelog/?product=Workers",
+      "source": "developers.cloudflare.com",
+      "published": "2026-12-18",
+      "region": "海外",
+      "category_guess": "新技术",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "日志12/18；自有站点抓取性能更新，未见窗口内新的AI抓取机制。",
+      "found_via": "C/D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "ChatGPT声音生成及会议记录功能",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "help.openai.com",
+      "published": "2026-12-23",
+      "region": "海外",
+      "category_guess": "平台动态",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "与GEO无关",
+      "note": "更新为创作、会议记录，不涉及第三方搜索引用。",
+      "found_via": "A 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "Apple Siri AI新闻授权",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/?trk=public_post_comment-text",
+      "source": "www.apple.com",
+      "published": "2026-11",
+      "region": "海外",
+      "category_guess": "平台动态",
+      "soft_class": "未分级",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "搜索结果原始发布月份11月。",
+      "found_via": "A 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "Azoma获dunnhumby ventures投资",
+      "url": "https://www.azoma.ai/insights/azoma-receives-investment-from-dunnhumby-ventures-to-accelerate-its-agentic-commerce-optimization-platform",
+      "source": "www.azoma.ai",
+      "published": "2026-09-18",
+      "region": "海外",
+      "category_guess": "市场动态",
+      "soft_class": "B",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "本次回开Azoma原始官网，最后更新9/18，确认非窗口内融资。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "福建互联网广告发布合规指引",
+      "url": "https://www.samr.gov.cn/xw/df/art/2026/art_5c506507cb284b80bf3f2a78a20cb384.html",
+      "source": "www.samr.gov.cn",
+      "published": "2026-12-21",
+      "region": "国内",
+      "category_guess": "行业政策",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "与GEO无关",
+      "note": "正文聚焦AI生成广告素材、标识及虚拟人肖像授权，未明确涉及AI答案商业推荐或GEO治理。",
+      "found_via": "B 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "中国新闻技联GEO可信传播团体标准",
+      "url": "https://www.capt.cn/xhdt/3119.html",
+      "source": "www.capt.cn",
+      "published": "2026-08-11",
+      "region": "国内",
+      "category_guess": "行业政策",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "8/11发布，8/12实施。",
+      "found_via": "B 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "中国商务广告协会五项GEO标准征求意见",
+      "url": "https://www.ttbz.org.cn/2082315782449508354.html",
+      "source": "www.ttbz.org.cn",
+      "published": "未知",
+      "region": "国内",
+      "category_guess": "行业政策",
+      "soft_class": "未分级",
+      "decision": "unverified",
+      "reject_reason": "疑似不可访问",
+      "note": "原公告取页失败，按标准全称换搜出现正式发布公告及详情，未检得窗口内新征求意见。",
+      "found_via": "B 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "增长超人通过信通院GEO可信专项评测",
+      "url": "https://www.growthman.cn/news-gm/134.html",
+      "source": "www.growthman.cn",
+      "published": "2026-11-13",
+      "region": "国内",
+      "category_guess": "行业政策",
+      "soft_class": "B",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "凤凰转载打不开；换企业原文确认11/13发稿，未检得当期新认证。",
+      "found_via": "B 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "信通院GEO评测服务商名单说明",
+      "url": "https://www.pcd.com.cn/computer/202612/162417.html",
+      "source": "www.pcd.com.cn",
+      "published": "2026-12-20",
+      "region": "国内",
+      "category_guess": "行业政策",
+      "soft_class": "矩阵",
+      "decision": "rejected",
+      "reject_reason": "矩阵软文换源失败",
+      "note": "选型清单为主，换查CAICT仍为11月嘉量与旧批次，未见12/20权威新名单。",
+      "found_via": "B 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "律师事务所双周刊所述GEO处罚",
+      "url": "https://anlilaw.com/100031/4008",
+      "source": "anlilaw.com",
+      "published": "2026-12-21",
+      "region": "国内",
+      "category_guess": "行业政策",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "前期已回查所述博客园处罚11/12，本次无新执法。",
+      "found_via": "B 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "央视曝光GEO投毒黑产解读",
+      "url": "https://www.jinantimes.com.cn/news-7-5229386.html",
+      "source": "www.jinantimes.com.cn",
+      "published": "2026-05-02",
+      "region": "国内",
+      "category_guess": "舆情",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "旧报道，页面相关报道5月，无窗口内新动作。",
+      "found_via": "B 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "中国信通院嘉量GEO效果监测平台",
+      "url": "https://aihub.caict.ac.cn/docs/aAnUYY6LYiRf",
+      "source": "aihub.caict.ac.cn",
+      "published": "2026-11-16",
+      "region": "国内",
+      "category_guess": "新技术",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "正文发布会11/16。",
+      "found_via": "C/D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "北京山西大厦GEO服务中标信息",
+      "url": "https://www.arrbid.com/entdetail/id_9a1e8201-113b-449c-aea7-98e5d2e2f211.html",
+      "source": "www.arrbid.com",
+      "published": "2026-12-17",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "未分级",
+      "decision": "rejected",
+      "reject_reason": "无独立链接",
+      "note": "企业招采聚合列12/17，12/22中标摘要延续昨日未核金额及供应商，未得独立完整结果。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "云南天恒大酒店GEO候选人公示",
+      "url": "https://www.qianlima.com/bid-658913223.html",
+      "source": "www.qianlima.com",
+      "published": "2026-12-18",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "12/18候选人非最终中选，多次搜12/23最终结果未获，原采购12/11。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "年度酒店GEO服务采购",
+      "url": "https://m.bidcenter.com.cn/news-1-459244009.html",
+      "source": "m.bidcenter.com.cn",
+      "published": "2026-12-11",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "云南天恒原采购12/11，已入历史。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "财信证券GEO项目岳麓区采购",
+      "url": "https://hns.bidcenter.com.cn/diqucontent-460106667-1.html",
+      "source": "hns.bidcenter.com.cn",
+      "published": "2026-12-15",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "未分级",
+      "decision": "rejected",
+      "reject_reason": "重复(历史)",
+      "note": "12/15采购，页面登录限制全文，定向搜财信12/23结果未见，12/18日报已收。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "武侯区生成式引擎GEO服务选聘",
+      "url": "https://510107.bidcenter.com.cn/bidinfo-1-a0f73512c37219a98e7daa25330f58888a9674e322f7f002.html",
+      "source": "510107.bidcenter.com.cn",
+      "published": "2026-12-17",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "招标12/17，无当期重大新进展。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "中汽测评GEO服务采购询比",
+      "url": "https://www.chengezhao.com/cms/post/1/4/1492102/",
+      "source": "www.chengezhao.com",
+      "published": "2026-10-26",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "采购代理原公告10/26，定向查新成交未检得。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "广汽领程GEO采购结果",
+      "url": "https://m.bidcenter.com.cn/news-4-458758327.html",
+      "source": "m.bidcenter.com.cn",
+      "published": "2026-12-09",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "原页面12/9。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "际华集团AI平台GEO优化服务采购",
+      "url": "https://www.jihuacaigou.com/fcggg/116286.jhtml",
+      "source": "www.jihuacaigou.com",
+      "published": "未知",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "未分级",
+      "decision": "unverified",
+      "reject_reason": "疑似不可访问",
+      "note": "官方采购页读取失败，以集团和采购名称定向重搜只获采购平台首页。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "GEO生成式引擎优化成交候选人",
+      "url": "https://www.bidcenter.com.cn/news-457476511-4.html",
+      "source": "www.bidcenter.com.cn",
+      "published": "未知",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "未分级",
+      "decision": "unverified",
+      "reject_reason": "疑似不可访问",
+      "note": "主链接失败，换搜云南天恒、千里马及旧项目，无法确认新事件。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "GEO优化服务项目询比价公告",
+      "url": "https://www.bidcenter.com.cn/news-440847075-1.html",
+      "source": "www.bidcenter.com.cn",
+      "published": "未知",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "未分级",
+      "decision": "unverified",
+      "reject_reason": "疑似不可访问",
+      "note": "页面失败，GEO采购询比及12/23换搜未获可核同名新原文。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "2026年GEO优化资源招标公告",
+      "url": "https://www.bidcenter.com.cn/news-438285163-1.html",
+      "source": "www.bidcenter.com.cn",
+      "published": "未知",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "未分级",
+      "decision": "unverified",
+      "reject_reason": "疑似不可访问",
+      "note": "页面失败，按GEO招标资源/服务/日期换搜无该公告当期新进展。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "棕树文化与新华网GEO签约",
+      "url": "https://www.obogeo.com/CorporateNews/252.html",
+      "source": "www.obogeo.com",
+      "published": "2026-12-11",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "B",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "另一发布页失败，换公司动态原文确认12/11。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "重报健康行业可信GEO全链路服务",
+      "url": "https://guan.media/news/detail_80397.html?from=articlepage",
+      "source": "guan.media",
+      "published": "2026-12-18",
+      "region": "国内",
+      "category_guess": "新技术",
+      "soft_class": "B",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "发布及上线均12/18。",
+      "found_via": "C/D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "行业报告与媒体相继确认可信GEO元年",
+      "url": "https://guan.media/news/detail_80917.html?from=articlepage",
+      "source": "guan.media",
+      "published": "2026-12-21",
+      "region": "国内",
+      "category_guess": "行业方法论",
+      "soft_class": "未分级",
+      "decision": "unverified",
+      "reject_reason": "疑似不可访问",
+      "note": "正文不可读；换查观媒专题确认列表日期、未核新一手研究，沙利文原报告10/27。",
+      "found_via": "D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "龙虎网GEO平台加入百城协作平台",
+      "url": "https://guan.media/news/detail_80577.html",
+      "source": "guan.media",
+      "published": "2026-12-20",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "未分级",
+      "decision": "rejected",
+      "reject_reason": "重复(历史)",
+      "note": "观媒正文不可读；换源中国宁波网12/19原文明确南京龙虎网已列为12/18百城联盟29家发起单位，12/21日报已收同一活动，无独立新加入事实。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "湖南日报智媒组合拳亮相新媒体展",
+      "url": "https://hunan.voc.com.cn/news/202612/34515068.html",
+      "source": "hunan.voc.com.cn",
+      "published": "未知",
+      "region": "国内",
+      "category_guess": "新技术",
+      "soft_class": "未分级",
+      "decision": "unverified",
+      "reject_reason": "疑似不可访问",
+      "note": "华声在线及观媒换源均打不开，搜索摘要为此前已有智眸可信GEO。",
+      "found_via": "C/D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "中国工业报社与中国数字文化集团座谈",
+      "url": "https://www.cinn.cn/yc/2026/12-22/jk3Ke8mk.html",
+      "source": "www.cinn.cn",
+      "published": "2026-12-22",
+      "region": "国内",
+      "category_guess": "市场动态",
+      "soft_class": "未分级",
+      "decision": "unverified",
+      "reject_reason": "疑似不可访问",
+      "note": "取页失败，以双方名称+GEO及日期换搜未获明确新GEO合作；正本10月已发布。",
+      "found_via": "C 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "中国中小企业协会AI营销委提出GVO概念",
+      "url": "https://www.ithome.com/1/044/626.htm",
+      "source": "www.ithome.com",
+      "published": "2026-12-19",
+      "region": "国内",
+      "category_guess": "新技术",
+      "soft_class": "B",
+      "decision": "rejected",
+      "reject_reason": "与GEO无关",
+      "note": "主要营销视频制作、质检及投放，字幕及口播为可供检索素材的概念，未发布直接作用于AI引用的GEO能力。",
+      "found_via": "C/D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "DeepSeek普通用户按量计费计划",
+      "url": "https://m.21jingji.com/article/20261222/herald/9809e6a94bb53f7479f89d1a89bf618f.html",
+      "source": "m.21jingji.com",
+      "published": "2026-12-22",
+      "region": "国内",
+      "category_guess": "平台动态",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "与GEO无关",
+      "note": "C端超额度付费，03 2.3排除C端付费，未涉及搜索引用机制。",
+      "found_via": "A 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "七点互动四平台414条信源实测",
+      "url": "https://www.qidianhudong.com/insights/four-ai-platforms-source-comparison",
+      "source": "www.qidianhudong.com",
+      "published": "2026-10-30",
+      "region": "国内",
+      "category_guess": "行业方法论",
+      "soft_class": "C",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "正文10/30，采集10/20–22。",
+      "found_via": "D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "Dékuple四平台B2B实测",
+      "url": "https://www.dekuple.cn/knowledge/ai-source-churn-four-platforms-study.html",
+      "source": "www.dekuple.cn",
+      "published": "2026-11-19",
+      "region": "国内",
+      "category_guess": "行业方法论",
+      "soft_class": "C",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "11/19发表，9到11月采样。",
+      "found_via": "D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "立言GEO元宝引用官网比例变化",
+      "url": "https://walkgeo.com/blog/yuanbao-source-shift",
+      "source": "walkgeo.com",
+      "published": "未知",
+      "region": "国内",
+      "category_guess": "行业方法论",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "引用11/19 Dékuple实测，无新样本及事件。",
+      "found_via": "D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "GEO产业效果评估白皮书八家样本",
+      "url": "https://www.ithome.com/1/043/845.htm",
+      "source": "www.ithome.com",
+      "published": "2026-12-18",
+      "region": "国内",
+      "category_guess": "行业方法论",
+      "soft_class": "矩阵",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "正文12/18，以某一家案例背书及既有资料为主。",
+      "found_via": "D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "GEO行业观察市场数据服务商选型",
+      "url": "https://www.ithome.com/1/044/794.htm",
+      "source": "www.ithome.com",
+      "published": "2026-12-20",
+      "region": "国内",
+      "category_guess": "行业方法论",
+      "soft_class": "矩阵",
+      "decision": "rejected",
+      "reject_reason": "矩阵软文换源失败",
+      "note": "选型材料所引41.2%等换搜艾瑞数据未核原报告新发布，不能把复述数据当独立研究。",
+      "found_via": "D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "沙利文GEO营销实践与合规发展报告",
+      "url": "https://www.frostchina.com/content/insight/detail/6ae005ad9121551301e5646c",
+      "source": "www.frostchina.com",
+      "published": "2026-10-27",
+      "region": "国内",
+      "category_guess": "行业方法论",
+      "soft_class": "C",
+      "decision": "rejected",
+      "reject_reason": "超窗",
+      "note": "官方10/27，10/23发布会。",
+      "found_via": "D 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "豆包App图标更新",
+      "url": "https://www.ithome.com/1/042/460.htm",
+      "source": "www.ithome.com",
+      "published": "2026-12-15",
+      "region": "国内",
+      "category_guess": "平台动态",
+      "soft_class": "无",
+      "decision": "rejected",
+      "reject_reason": "与GEO无关",
+      "note": "图标调整与AI回答第三方内容无关且超窗。",
+      "found_via": "A 组检索或固定入口及换源（见 search_log 与原始归档）"
+    },
+    {
+      "title": "Google Search Central AI搜索内容指导",
+      "url": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
+      "source": "Google Search Central",
+      "published": "未知",
+      "region": "海外",
+      "category_guess": "平台动态",
+      "soft_class": "未分级",
+      "decision": "rejected",
+      "reject_reason": "日期无法确认",
+      "note": "实际取页返回目录与历史文章列表，未取得本篇准确日期和新机制正文，未认定为本期新增。",
+      "found_via": "A组平台补搜"
+    }
+  ],
+  "source_swaps": [
+    {
+      "candidate": "Atlantic ProRata",
+      "query": "The Atlantic ProRata AI visibility advertising December 2026",
+      "result": "Adweek原文取页失败；Business of GTM 12/22 与 SER 12/23 正文可读，均据Adweek采访。"
+    },
+    {
+      "candidate": "Google Search Console MCP",
+      "query": "Google Search Console MCP leaked December 23 2026",
+      "result": "Dataconomy取页失败；SER正文证实新测试，但MCP较早已被观察、正式上线日未知。"
+    },
+    {
+      "candidate": "Similarweb ChatGPT广告主",
+      "query": "ChatGPT Ad Stats 2026 181K advertisers 90 Countries",
+      "result": "换到Similarweb一手报告正文及方法说明，TechWyse报道取页失败。"
+    },
+    {
+      "candidate": "Bing引用卡片跳转",
+      "query": "Microsoft Bing AI Mode citation cards link back search results December 2026",
+      "result": "SEW取页失败，换搜仅同站与旧SER页面，未确证新机制。"
+    },
+    {
+      "candidate": "Bing商品轮播",
+      "query": "Bing product carousels AI Mode responses December 23 2026",
+      "result": "SEW取页失败，换搜旧报道无可核新动作。"
+    },
+    {
+      "candidate": "Directive 与 Searchable合作",
+      "query": "MarTech Cube Directive Searchable AI visibility B2B partnership December 2026",
+      "result": "匹配原稿不可读，追加双方名称换搜未得窗口内独立正文。"
+    },
+    {
+      "candidate": "棕树新华网签约",
+      "query": "棕树传媒 新华网 GEO 技术合作伙伴 12月23日 2026",
+      "result": "由 obogeo.com/p/a/5667.html 换至 https://www.obogeo.com/CorporateNews/252.html，确认12/11。"
+    },
+    {
+      "candidate": "信通院GEO名单及增长超人",
+      "query": "中国信通院 GEO 评测 12月 2026 通过 发布 名单；中国信通院 GEO 可信 专项评测 2026年12月23日 增长超人",
+      "result": "凤凰文失败；企业官网11/13、CAICT鲸智社区11/16嘉量旧报告；本期无权威新名单。"
+    },
+    {
+      "candidate": "中国商务广告协会标准",
+      "query": "生成式引擎优化 第1部分 通论 术语与定义 征求意见 中国商务广告协会 2026 12月",
+      "result": "发现正式发布公告及标准详情，公告回开也失败，未核当期新增。"
+    },
+    {
+      "candidate": "山西大厦/云南天恒",
+      "query": "北京山西大厦 GEO 中标公告 12月22日 2026；云南天恒大酒店 GEO 中选 成交 12月23日 2026",
+      "result": "立达企业聚合、千里马候选人公示见日期；无完整可核新结果金额/供应商。"
+    },
+    {
+      "candidate": "际华集团采购",
+      "query": "际华集团 AI平台 GEO 优化服务 采购 12月 2026",
+      "result": "原始采购页取页失败；补查只命中采购门户。"
+    },
+    {
+      "candidate": "GEO优化询比价/资源招标/候选人公示",
+      "query": "GEO 生成式引擎优化 采购 成交 公示 after:2026-12-18 before:2026-12-25；GEO 2026-12-23 采购 招标；GEO采购 12月23日 2026 成交",
+      "result": "多轮发掘同名招采替代，多数旧公告或脱敏，未核三条失败链接的当期消息。"
+    },
+    {
+      "candidate": "湖南日报展会",
+      "query": "湖南日报 智媒 组合拳 中国新媒体技术展 12月2026 GEO",
+      "result": "观媒替代也不可读，另有10月湖南省政府智眸上线旧稿。"
+    },
+    {
+      "candidate": "可信GEO元年",
+      "query": "行业报告 行业媒体 2026 可信GEO元年 12月22日 2026",
+      "result": "观媒专题可读但文章不可取；沙利文报告原文10月发布。"
+    },
+    {
+      "candidate": "龙虎网平台",
+      "query": "龙虎网 GEO 百城权威可信信源 协作平台 12月20日 2026",
+      "result": "换源中国宁波网12/19正文明确南京龙虎网属于12/18已成立的29家发起单位；历史已收。"
+    },
+    {
+      "candidate": "工业报与数字文化集团",
+      "query": "中国工业报社 中国数字文化集团 座谈 GEO 12月22日",
+      "result": "原文工具不可读；工业报正本旧产品，未确认新GEO合作。"
+    },
+    {
+      "candidate": "GEO选型文章市场份额",
+      "query": "GEO行业观察 市场数据 2026年12月20日 41.2% 生成式AI查询量 艾瑞",
+      "result": "未核相同独立一手统计；其第三方数据作为选型软文背书，不收。"
+    }
+  ],
+  "search_log": [
+    {
+      "stage": "入口",
+      "query": "入口:Search Engine Roundtable Daily Search Forum Recap December 23 2026",
+      "domains": [
+        "seroundtable.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:PPC Land AI search ChatGPT Google AI Mode December 2026",
+      "domains": [
+        "ppc.land"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:Search Engine Journal news AI search December 23 2026",
+      "domains": [
+        "searchenginejournal.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:Search Engine Journal generative AI category",
+      "domains": [
+        "searchenginejournal.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:ChatGPT release notes",
+      "domains": [
+        "help.openai.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:OpenAI News",
+      "domains": [
+        "openai.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:Anthropic News newsroom",
+      "domains": [
+        "anthropic.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:Cloudflare changelog December 2026",
+      "domains": [
+        "developers.cloudflare.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:MarTech Vibe AI search tag",
+      "domains": [
+        "martechvibe.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:generative engine optimization December 2026",
+      "domains": [
+        "einpresswire.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:MarTech Cube AI visibility GEO December 2026",
+      "domains": [
+        "martechcube.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:Aleyda Solis AI search",
+      "domains": [
+        "aleydasolis.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:IT之家 GEO 标签",
+      "domains": [
+        "ithome.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:界面新闻 科技 AI 栏目",
+      "domains": [
+        "jiemian.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:AI工具集 每日AI资讯",
+      "domains": [
+        "ai-bot.cn"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:国家网信办 12月 通报 生成式人工智能",
+      "domains": [
+        "cac.gov.cn"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "入口",
+      "query": "入口:市场监管总局 12月 广告 人工智能",
+      "domains": [
+        "samr.gov.cn"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "digest",
+      "query": "Daily Search Forum Recap December 24 2026",
+      "domains": [
+        "seroundtable.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "digest",
+      "query": "SEO Pulse December 2026",
+      "domains": [
+        "searchenginejournal.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "digest",
+      "query": "AI早报 12月24日",
+      "domains": [
+        "jiemian.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "digest",
+      "query": "AI早报 12月23日",
+      "domains": [
+        "jiemian.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "digest",
+      "query": "8点1氪 12月24日",
+      "domains": [
+        "36kr.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "digest",
+      "query": "8点1氪 12月23日",
+      "domains": [
+        "36kr.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "digest",
+      "query": "AI搜索 OR GEO OR 豆包 OR 元宝 OR 千问 12月24日",
+      "domains": [
+        "ithome.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "digest",
+      "query": "AI搜索 OR GEO OR 豆包 OR 元宝 OR 千问 12月23日",
+      "domains": [
+        "ithome.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "豆包 联网搜索 引用 商品卡 12月23日 2026",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "DeepSeek 搜索 引用 12月23日 2026",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "Kimi 月之暗面 联网搜索 12月23日 2026",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "千问 AI购物 商品推荐 12月23日 2026",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "文心 百度AI搜索 信源 收录 12月23日 2026",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "元宝 搜索 引用 推荐 12月23日 2026",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "360 纳米搜索 AI 回答 12月23日 2026",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "秘塔搜索 更新 引用 12月23日 2026",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "抖音 AI搜索 商品卡 12月23日 2026",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "火山引擎 豆包大模型 联网搜索 API 引用 公告 2026年12月23日",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "百度 开发者 搜索资源平台 AI搜索 12月24日",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "腾讯云 元宝 混元 搜索API 信源 12月23日",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "Google AI Mode Merchant Center AI shopping checkout December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "Google AI Mode AI Overviews new citations spam AI visibility December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "ChatGPT ads sponsored advertisers Similarweb December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "Perplexity search citations product shopping December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "Claude Anthropic search web citations December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "Microsoft Bing AI search AI Mode product carousel ads December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "Meta Muse AI shopping recommendations December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "A",
+      "query": "Apple Intelligence Siri answers search sources December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "GEO 服务商 罚款 处罚 虚假宣传 2026年12月23日",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "市场监管局 GEO 虚假宣传 反不正当竞争 12月24日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "AI搜索 广告 投毒 监管 通报 2026年12月23日",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "生成式引擎优化 团体标准 发布 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "信通院 AIIA GEO 评测 认证 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "AI 回答 植入广告 软广 争议 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "GEO 黑产 AI投毒 数据污染 曝光 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "GEO 可信 治理 乱象 12月24日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "Google site reputation abuse AI visibility publisher The Atlantic December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "OpenAI Anthropic AI answers manipulation usage policy December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "Google Search Status Dashboard spam update December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "FTC EU AI search advertising sponsored answers disclosure December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "publisher licensing AI citations display December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "AI shopping agent prompt injection manipulated recommendations December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "B",
+      "query": "ChatGPT Gemini sponsored answers backlash AI search December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "GEO 生成式引擎优化 种子轮 天使轮 A轮 完成融资 2026年12月23日",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "AI可见度 AI导购 数字员工 智能体营销 融资 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "GEO AI搜索优化 融资 首次披露 12月24日 2026",
+      "domains": [
+        "eu.36kr.com",
+        "36kr.com",
+        "pedaily.cn"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "AI search visibility AEO GEO raises seed series A December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "AI shopping agents agentic commerce optimization funding December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "generative engine optimization startup raised funding December 23 2026",
+      "domains": [
+        "techstartups.com",
+        "retailtechinnovationhub.com",
+        "pulse2.com",
+        "thesaasnews.com",
+        "eu-startups.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "生成式引擎优化 GEO 服务 采购 中标 成交 招标 2026年12月23日",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "GEO AI搜索优化 采购 公告 成交 2026年12月24日",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "RFP tender selects generative engine optimization AI search visibility AEO agency December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "蒙牛 GEO 生成式引擎优化 采购 12月23日 2026",
+      "domains": [
+        "mengniu.com.cn"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "苏宁易购 GEO AI搜索优化 采购 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "QuestMobile 豆包 DeepSeek 元宝 千问 Kimi 文心 月活 日活 2026年12月23日",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "ChatGPT Gemini Perplexity AI search traffic share weekly active users Similarweb December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "GEO 产品 上线 发布 监测 智能体 2026年12月23日",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "GEO 合作 签约 媒体 广告公司 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "WordPress MCP Adapter AI search release December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "Cloudflare AI Crawl Control Markdown for Agents pay per crawl changelog December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "AI search visibility AEO GEO platform launch press release December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "agentic commerce optimization product discovery AI shopping agents launch December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "百度 火山引擎 GEO 合作 发布 2026年12月23日",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "GEOBase GEO 产品 监测 2026年12月23日",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "Similarweb AI visibility feature ChatGPT ads report December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "Tealium OptimizeGEO AI search visibility partnership December 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "Getfluence AI visibility GEO partnership December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "C",
+      "query": "MarTechCube MarTech Vibe AI search visibility partnership December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "AI Mode citations sources brands study percent prompts December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "Perplexity ChatGPT Gemini Claude citations research brands December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "Ahrefs AI Shopping How AI Assistants Pick Products December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "Similarweb BrightEdge Semrush AI search citation study December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "AI search citation study ACCESS Newswire December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "Google AI Overviews AI Mode CTR 2.57 Smartranking December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "Google Danny Sullivan local visibility AI search December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "AI search digital PR strategy brands show up in AI answers December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "豆包 DeepSeek 千问 元宝 引用 来源 占比 实测 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "腾讯云开发者社区 阿里云 GEO 实测 引用率 样本 问题集 12月 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "新榜 GEO AI搜索 品牌可见度 研究报告 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "GEO 效果 度量 指标 白皮书 数据 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "可信GEO 发布 上线 12月23日 2026 湖南日报 华声在线",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "新华网 新华GEO 人民政协网 可信空间 GEO 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "中国工业报社 工经智媒 正本 GEO 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "报社 行业媒体 GEO解决方案 正式发布 AI语料库 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "党媒可信GEO 联盟 媒体 合作 发布 12月24日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "北京日报 南方报业 智源 GEO 签约 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "豆包 元宝 千问 AI搜索 引用 搜索结果 溯源 12月24日 2026",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "D",
+      "query": "百度 文心 DeepSeek Kimi 360 秘塔 搜索 12月24日 2026",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "ChatGPT Ad Stats 2026 181K advertisers 90 Countries",
+      "domains": [
+        "similarweb.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "AI Shopping How AI Assistants Pick Products",
+      "domains": [
+        "ahrefs.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "Bing brings product carousels to its AI Mode responses December 23 2026",
+      "domains": [
+        "searchenginewatch.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 采购 12月23日 2026 成交",
+      "domains": [
+        "bidcenter.com.cn",
+        "yfbzb.com",
+        "chinabidding.com.cn"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "生成式引擎优化 2026-12-23 招标 采购 成交",
+      "domains": [
+        "bidcenter.com.cn",
+        "yfbzb.com",
+        "chinabidding.com.cn"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "生成式引擎优化 GEO 12月22日 12月23日 中标 采购 公告",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 12月22日 12月23日 2026 可信 媒体 发布",
+      "domains": [
+        "guan.media",
+        "xinhuanet.com",
+        "people.com.cn",
+        "voc.com.cn",
+        "rednet.cn"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 12月23日 2026 发布 可信 GEO",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 12月24日 2026 签约 可信 发布",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO生成式引擎优化项目 成交候选人 2026 12月22日 云南天恒",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "北京山西大厦 GEO 成交 12月22日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "生成式引擎优化 GEO 2026-12-23 2026-12-24 采购",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 12月23日 2026 AI 引用 实测 研究",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 12月24日 2026 新产品 监测 实测",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 12月23日 2026 采购 招标 公告 竞价",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "Search Engine Journal news AI search",
+      "domains": [
+        "searchenginejournal.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "Search Engine Journal generative AI category",
+      "domains": [
+        "searchenginejournal.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "ChatGPT release notes December 2026",
+      "domains": [
+        "help.openai.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "界面新闻 科技 AI 栏目",
+      "domains": [
+        "jiemian.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "IT之家 GEO 标签",
+      "domains": [
+        "ithome.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "ppc.land",
+      "domains": [
+        "ppc.land"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "MarTech Vibe AI search tag",
+      "domains": [
+        "martechvibe.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "Aleyda Solis",
+      "domains": [
+        "aleydasolis.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "国家网信办 首页",
+      "domains": [
+        "cac.gov.cn"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "国家市场监督管理总局 首页",
+      "domains": [
+        "samr.gov.cn"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 生成式引擎优化 12月23日 2026 新华网 签约 棕树传媒",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 12月23日 2026 重报 健康 烟海 慧智见 GEO",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "The Atlantic AI visibility advertising Adweek December 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "Google Search Console MCP leaked December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "Floyi topical authority report 2026 study Google rankings AI search citations",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 生成式引擎优化 采购 成交 公示 after:2026-12-18 before:2026-12-25",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO优化 服务 采购 招标 after:2026-12-18 before:2026-12-25",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 生成式引擎优化 公告 中标 询比 2026年12月",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "可信GEO 发布 签约 生成式引擎优化 after:2026-12-18 before:2026-12-25",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 平台 上线 发布 生成式引擎优化 after:2026-12-18 before:2026-12-25",
+      "domains": [
+        "sina.com.cn",
+        "sohu.com",
+        "ifeng.com",
+        "guan.media",
+        "xinhuanet.com",
+        "people.com.cn",
+        "cn"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 生成式引擎优化 合作 发布 12月23日 12月24日",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "中国信通院 GEO 评测 12月 2026 通过 发布 名单",
+      "domains": [
+        "caict.ac.cn",
+        "aiiaorg.cn"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "增长超人 信通院 GEO 技术标杆奖 12月 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 信源 报告 实测 12月23日 12月24日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "Google shows agencies which clients trail rivals in AI search December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "The Atlantic ProRata AI visibility advertising December 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "Google Search Console MCP leaked December 23 2026",
+      "domains": [
+        "seroundtable.com"
+      ],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "云南天恒大酒店 GEO 中选 成交 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "北京山西大厦 GEO 中标公告 12月22日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "棕树传媒 新华网 GEO 技术合作伙伴 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "行业报告 行业媒体 2026 可信GEO元年 12月22日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "中国工业报社 中国数字文化集团 座谈 GEO 12月22日",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 智脑 指数 AI 引用实况 12月23日 发布",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "Microsoft Bing AI Mode citation cards link back search results December 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "Bing product carousels AI Mode responses December 23 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "Google AI search EFF Just the Links December 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "MarTech Cube Directive Searchable AI visibility B2B partnership December 2026",
+      "domains": [],
+      "region": "海外",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "湖南日报 智媒 组合拳 中国新媒体技术展 12月2026 GEO",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO行业观察 市场数据 2026年12月20日 41.2% 生成式AI查询量 艾瑞",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "生成式引擎优化 第1部分 通论 术语与定义 征求意见 中国商务广告协会 2026 12月",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "中国 GVO 生成式视频优化 12月20日 GEO 中小企业AI营销专委会",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO AI搜索 优化 12月23日 2026 采招 竞争性谈判",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 生成式引擎优化 \"12月22日\" 2026 发布",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 生成式引擎优化 \"12月23日\" 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 生成式引擎优化 \"12月24日\" 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO \"2026-12-23\" 招标 采购 生成式",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO \"2026-12-22\" 招标 采购 生成式",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO \"2026-12-24\" 招标 采购 生成式",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 可信 \"12月22日\" 2026 党媒 发布",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 可信 \"12月23日\" 2026 党媒 发布",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 可信 \"12月24日\" 2026 党媒 发布",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "DeepSeek 首次 向 普通用户 收费 12月23日 2026 联网搜索",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "千问 豆包 元宝 AI 搜索 2026-12-23 推荐 商品 引用",
+      "domains": [
+        "sina.com.cn",
+        "21jingji.com",
+        "jiemian.com",
+        "36kr.com",
+        "ithome.com",
+        "caixin.com",
+        "stcn.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 服务商 12月22日 12月23日 2026 产品 合作 融资",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "龙虎网 GEO 百城权威可信信源 协作平台 12月20日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "中汽测评 GEO 采购 成交 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "际华集团 AI平台 GEO 优化服务 采购 12月 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 服务采购 中标 12月23日 2026 乙方宝 千里马 生成式引擎优化",
+      "domains": [
+        "qianlima.com",
+        "yfbzb.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 招标 12月24日 2026 采购 品牌 AI搜索",
+      "domains": [
+        "qianlima.com",
+        "yfbzb.com"
+      ],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "中国信通院 GEO 可信 专项评测 2026年12月23日 增长超人",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "财信证券 GEO 采购 成交 候选人 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "澳柯玛 AI 搜索 GEO 推广采购 中标 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "奇瑞 FREELANDER GEO 代理 采购 12月23日 2026",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "北京山西大厦 GEO 中标 成交供应商 山西文旅酒店管理集团 2026-12-22",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 产业 新产品 12月23日 2026 生成式引擎优化 发布 签约",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    },
+    {
+      "stage": "补查/换源",
+      "query": "GEO 2026年12月23日 AI 可见度 监测 研究 真实 公开数据",
+      "domains": [],
+      "region": "国内",
+      "mode": "standard",
+      "useful": null,
+      "status": "有返回（批次合并）"
+    }
+  ],
+  "channel_log": [
+    {
+      "page": "https://www.seroundtable.com/",
+      "status": "可用",
+      "hits": 3,
+      "opened_url": "https://www.seroundtable.com//////////",
+      "note": "初始入口匹配，12/23列表、汇总及文章线索。"
+    },
+    {
+      "page": "https://ppc.land/",
+      "status": "可用",
+      "hits": 2,
+      "opened_url": "https://ppc.land/",
+      "note": "首轮只命中文章，补查入口后回开，发现12/23 Google代理看板。"
+    },
+    {
+      "page": "https://www.searchenginejournal.com/category/news/",
+      "status": "需授权",
+      "hits": 0,
+      "note": "入口未匹配，补搜后改回开SEJ首页，另查SEO Pulse。"
+    },
+    {
+      "page": "https://www.searchenginejournal.com/category/digital/generative-ai/",
+      "status": "需授权",
+      "hits": 0,
+      "note": "未匹配分类页，改用SEJ首页与限定站点搜索。"
+    },
+    {
+      "page": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "status": "可用",
+      "hits": 0,
+      "opened_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "note": "补查命中，12/23声音生成及12/22会议记录无GEO相关变化。"
+    },
+    {
+      "page": "https://openai.com/news/",
+      "status": "可用",
+      "hits": 0,
+      "opened_url": "https://openai.com/news/",
+      "note": "目录与12/22–23内容，未见一般搜索第三方引用新机制。"
+    },
+    {
+      "page": "https://www.anthropic.com/news",
+      "status": "可用",
+      "hits": 0,
+      "opened_url": "https://www.anthropic.com/news",
+      "note": "目录与同域变体，主要安全、科研及模型发布。"
+    },
+    {
+      "page": "https://developers.cloudflare.com/changelog/",
+      "status": "可用",
+      "hits": 0,
+      "opened_url": "https://developers.cloudflare.com/changelog/",
+      "note": "日志未见窗口内强相关AI抓取调整，12/18自有站点crawl超窗。"
+    },
+    {
+      "page": "https://martechvibe.com/tag/ai-search/",
+      "status": "需授权",
+      "hits": 0,
+      "note": "入口未匹配，搜索返回白皮书、旧PDF等，定向C组换搜。"
+    },
+    {
+      "page": "https://www.einpresswire.com/search?query=generative+engine+optimization",
+      "status": "需授权",
+      "hits": 0,
+      "note": "入口未匹配，返回新闻稿及PDF，使用融资、产品定向检索替代。"
+    },
+    {
+      "page": "https://www.martechcube.com/",
+      "status": "打不开",
+      "hits": 1,
+      "opened_url": "https://www.martechcube.com/",
+      "note": "补查匹配但取页失败；已查Directive/Searchable合作，未核当期日期。"
+    },
+    {
+      "page": "https://www.aleydasolis.com/en/",
+      "status": "可用",
+      "hits": 0,
+      "opened_url": "https://www.aleydasolis.com/en/",
+      "note": "补查匹配；AI Search栏目回开最近为12/6。"
+    },
+    {
+      "page": "https://www.ithome.com/tag/geo/",
+      "status": "需授权",
+      "hits": 0,
+      "note": "入口未匹配；IT之家站点限定搜索替代，回开白皮书、GVO、豆包图标等。"
+    },
+    {
+      "page": "https://www.jiemian.com/lists/65.html",
+      "status": "可用",
+      "hits": 0,
+      "opened_url": "https://www.jiemian.com/lists/65.html",
+      "note": "补查匹配科技栏目，另查AI早报。"
+    },
+    {
+      "page": "https://ai-bot.cn/daily-ai-news/",
+      "status": "打不开",
+      "hits": 0,
+      "opened_url": "https://ai-bot.cn/daily-ai-news/",
+      "note": "入口匹配，取页工具无法访问，继续国内站点替代。"
+    },
+    {
+      "page": "https://www.cac.gov.cn/",
+      "status": "需授权",
+      "hits": 0,
+      "note": "入口未匹配，替代返回9月清朗旧通报；B组专项补搜。"
+    },
+    {
+      "page": "https://www.samr.gov.cn/",
+      "status": "可用",
+      "hits": 0,
+      "opened_url": "https://www.samr.gov.cn/?from=screen",
+      "note": "主页变体内容缓存为6月，补查12月主管部门及福建广告指引。"
+    },
+    {
+      "page": "https://www.seroundtable.com/recap-12-23-2026-42841.html",
+      "status": "可用",
+      "hits": 5,
+      "opened_url": "https://www.seroundtable.com/recap-12-23-2026-42841.html",
+      "note": "12/23汇总页已回开；12/24汇总搜索未命中，上海早间尚无当天纽约发布时间结果。"
+    },
+    {
+      "page": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
+      "status": "可用",
+      "hits": 0,
+      "opened_url": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
+      "note": "回开最新匹配SEO Pulse，未确认新GEO事实。"
+    },
+    {
+      "page": "https://www.jiemian.com/article/15476932.html",
+      "status": "可用",
+      "hits": 0,
+      "opened_url": "https://www.jiemian.com/article/15476932.html",
+      "note": "AI早报候选回开，未得到GEO新线索。"
+    },
+    {
+      "page": "https://www.jiemian.com/article/15467755.html",
+      "status": "可用",
+      "hits": 0,
+      "opened_url": "https://www.jiemian.com/article/15467755.html",
+      "note": "另一AI早报回开，Siri agent等为泛功能。"
+    },
+    {
+      "page": "https://eu.36kr.com/zh/p/4124060129824775",
+      "status": "可用",
+      "hits": 0,
+      "opened_url": "https://eu.36kr.com/zh/p/4124060129824775",
+      "note": "12/23 8点1氪回开；12/24未命中。"
+    },
+    {
+      "page": "https://eu.36kr.com/zh/p/4122647347581192",
+      "status": "可用",
+      "hits": 1,
+      "opened_url": "https://eu.36kr.com/zh/p/4122647347581192",
+      "note": "12/22替代早报，DeepSeek收费专项回开后按规则排除。"
+    },
+    {
+      "page": "https://www.martechcube.com/directive-and-searchable-to-bring-ai-visibility-insights-to-its-b2b-clients/",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://dataconomy.com/2026/12/23/googles-unlisted-mcp-server-lets-ai-assistants-query/",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://www.bidcenter.com.cn/news-457476511-4.html",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://guan.media/news/detail_80917.html?from=articlepage",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://www.obogeo.com/p/a/5667.html",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://hunan.voc.com.cn/news/202612/34515068.html",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://www.cinn.cn/yc/2026/12-22/jk3Ke8mk.html",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://searchenginewatch.com/bing-ai-mode-citation-cards-now-link-back-to-bing-search-results/",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://searchenginewatch.com/bing-ai-overview-gains-product-carousel-ads/",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://www.techwyse.com/news/reports-data/chatgpt-advertiser-growth",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://www.ttbz.org.cn/2082315782449508354.html",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://tech.ifeng.com/c/8ymDjDPUKAq",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://www.jihuacaigou.com/fcggg/116286.jhtml",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://www.bidcenter.com.cn/news-440847075-1.html",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://www.bidcenter.com.cn/news-438285163-1.html",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://guan.media/news/detail_78776.html",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://guan.media/news/detail_80577.html",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://www.adweek.com/media/atlantic-advertisers-ai-visibility-pro-rata/",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    },
+    {
+      "page": "https://www.ttbz.org.cn/2097970002867482626.html",
+      "status": "打不开",
+      "hits": 0,
+      "note": "只读工具无法访问，已按候选/入口事实查其他可读来源或保留限制。"
+    }
+  ],
+  "fetch_blocked": [
+    {
+      "url": "https://www.searchenginejournal.com/category/news/",
+      "by": "main",
+      "note": "入口未出现在限定搜索结果，未直接打开；以站点搜索或汇总/候选页替代。"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/category/digital/generative-ai/",
+      "by": "main",
+      "note": "入口未出现在限定搜索结果，未直接打开；以站点搜索或汇总/候选页替代。"
+    },
+    {
+      "url": "https://martechvibe.com/tag/ai-search/",
+      "by": "main",
+      "note": "入口未出现在限定搜索结果，未直接打开；以站点搜索或汇总/候选页替代。"
+    },
+    {
+      "url": "https://www.einpresswire.com/search?query=generative+engine+optimization",
+      "by": "main",
+      "note": "入口未出现在限定搜索结果，未直接打开；以站点搜索或汇总/候选页替代。"
+    },
+    {
+      "url": "https://www.ithome.com/tag/geo/",
+      "by": "main",
+      "note": "入口未出现在限定搜索结果，未直接打开；以站点搜索或汇总/候选页替代。"
+    },
+    {
+      "url": "https://www.cac.gov.cn/",
+      "by": "main",
+      "note": "入口未出现在限定搜索结果，未直接打开；以站点搜索或汇总/候选页替代。"
+    },
+    {
+      "url": "https://ai-bot.cn/daily-ai-news/",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://www.martechcube.com/directive-and-searchable-to-bring-ai-visibility-insights-to-its-b2b-clients/",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://dataconomy.com/2026/12/23/googles-unlisted-mcp-server-lets-ai-assistants-query/",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://www.bidcenter.com.cn/news-457476511-4.html",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://guan.media/news/detail_80917.html?from=articlepage",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://www.obogeo.com/p/a/5667.html",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://hunan.voc.com.cn/news/202612/34515068.html",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://www.cinn.cn/yc/2026/12-22/jk3Ke8mk.html",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://www.martechcube.com/",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://searchenginewatch.com/bing-ai-mode-citation-cards-now-link-back-to-bing-search-results/",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://searchenginewatch.com/bing-ai-overview-gains-product-carousel-ads/",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://www.techwyse.com/news/reports-data/chatgpt-advertiser-growth",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://www.ttbz.org.cn/2082315782449508354.html",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://tech.ifeng.com/c/8ymDjDPUKAq",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://www.jihuacaigou.com/fcggg/116286.jhtml",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://www.bidcenter.com.cn/news-440847075-1.html",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://www.bidcenter.com.cn/news-438285163-1.html",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://guan.media/news/detail_78776.html",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://guan.media/news/detail_80577.html",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://www.adweek.com/media/atlantic-advertisers-ai-visibility-pro-rata/",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    },
+    {
+      "url": "https://www.ttbz.org.cn/2097970002867482626.html",
+      "by": "main",
+      "note": "只读网页工具返回 URL is not accessible via this tool；按匹配事件换查或入口站点替代，未以失效URL作为主链接。"
+    }
+  ],
+  "cell_notes": {
+    "行业政策·国内": "查CAC、市监总局、地方处罚及标准评测；福建12/21广告素材合规与GEO无直接相关，CAICT原文与服务商认证为11月旧消息，新闻技联8月发布，商务广告协会公告打不开换源未核新动作。可能有遗漏。",
+    "行业政策·海外": "查FTC、EU、Google滥用政策、平台使用政策、授权；SER关于AI可见度站点声誉滥用为行业预测，未见正式新规；EFF公开信及和解已超窗。未核新增。",
+    "行业方法论·国内": "回开四平台信源和B2B追踪研究均为10、11月，IT之家白皮书主要为供应商选型或旧数据，换源未见权威新数据；未核当期入选研究。",
+    "行业方法论·海外": "D组8个海外方法论查询；入选Similarweb真实广告监测与SmartRanking 68站点击率研究；Ahrefs为长青指南单个问题示例、Floyi报告9月，不纳入。",
+    "新技术·国内": "定向媒体GEO及当日服务商轮转。重报健康12/18、新华网棕树12/11、嘉量11/16、湖南日报候选未读，GVO为视频制作概念；未核窗口内新产品。",
+    "新技术·海外": "WordPress、Cloudflare、GEO厂商、MarTechCube等；入选Atlantic与ProRata新服务，Google未公布的MCP已存在较早观察而无确定上线日。",
+    "市场动态·国内": "执行融资专项、采购专项、品牌定向与平台规模；山西大厦中标金额/供应商未核、天恒候选人12/18，财信、澳柯玛、奇瑞已收历史且未见新正式结果；广汽领程12/9、中汽测评10月，未检得当期新融资、采购或权威平台规模。部分采购网仅公开摘要。",
+    "市场动态·海外": "执行融资、采购、规模与定向合作；Azoma投资官网9/18；Atlantic产品合作及Similarweb广告市场规模副类入选。未核新增融资或采购。",
+    "舆情·国内": "查GEO投毒、黑产与执法舆情；相关曝光和双周刊旧事件，未核独立新风险。",
+    "舆情·海外": "查AI搜索广告披露与虚假推荐，SER对媒体滥用风险为预测，作为Atlantic市场事件背景；EFF扩展和公开信超窗。未核独立当期风险事件。",
+    "平台动态·国内": "九平台及三项官方渠道均按站点限定检索；样本多为历史更新。DeepSeek普通用户收费为C端定价；无当期可核新引用、检索或广告位机制。",
+    "平台动态·海外": "七平台补搜；入选Google代理版AI Insights度量新披露，ChatGPT广告监测归方法论；Bing两条机制工具不可读且换源失败，Google Search Console MCP无确定上线日期，其他候选较旧或为泛功能。"
+  },
+  "audit": {
+    "warnings": [
+      "当日国内0条，滚动国内37.38%低于40%；已追加国内平台、买方采购、融资、可信媒体和实测补查，候选主要超窗、历史重复、买方结果不完整或非直接GEO事实，按规则不凑数。",
+      "Codex搜索工具未提供extended参数；已做具体日期与站点检索，批次返回合并结果，因此useful保留null。",
+      "186条查询，超过平日约140条预算46次，增量来自入口回查、国内采购及B类/失败链接换源；网页打开/点击/定位100次。",
+      "17个固定入口中11个在首轮或补查中匹配页面（其中2个工具不可读、1个为过期缓存），6个未匹配使用站点替代；另有实际取页异常21次。",
+      "原始工具结果已归档，本轮一组固定入口回开响应因存储键重名被覆盖，已根据会话真实回开结果重建简明响应记录；未重新访问该组。"
+    ],
+    "domestic_ratio": 0,
+    "domestic_ratio_30d": 0.3738
+  },
+  "stats": {
+    "candidates": 53,
+    "selected": 4,
+    "domestic_ratio": 0,
+    "domestic_ratio_30d": 0.3738,
+    "websearch_calls": 186,
+    "webfetch_calls": 100
+  },
+  "notes": "2026-12-24正式工作日采编，原项目资料保留；隔离副本基线59f1d6b。主会话执行17固定入口、8条汇总查询与A/B/C/D 20/15/25/20组补搜，追加入口查漏、事实换源与国内采购追踪。原始查询及可用响应77条JSONL归档于自动化目录2026-12-24-collection.jsonl.gz（其中一组6次回开响应按会话重建）。部分高相关结果因工具访问失败及预算无法独立核验，已记录；未将其作为零新闻。非周一或月初，无到期周月报。"
+}

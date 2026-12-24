@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-24",
+  "status": "normal",
+  "highlights": [
+    "平台官方曝光测量进一步走向代理客户组合级的自然声量对标，68站点的点击研究提示行业、终端及页面类型应纳入效果基线。",
+    "媒体开始把赞助内容AI可见度作为独立产品销售，ChatGPT广告主监测显示规模增长与点击、留存表现分化，对付费和自然曝光需采用各自衡量口径。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-24-01",
+      "category": "平台动态",
+      "region": "海外",
+      "platform": "Google",
+      "platform_topic": "测量与数据",
+      "title": "Google Merchant Center 代理版新增 AI Insights 客户对标页面",
+      "summary": "12月23日媒体发现代理版帮助文档新增AI Insights，可按日期、国家及品类对比客户与竞品平均声量份额，并下钻5个高流量品类。底层报告覆盖五国英文AI Mode与AI Overviews自然展示，无竞品数据时显示横线。具体上线日及覆盖全部代理账号的情况未披露。",
+      "insight": "将代理商多客户看板与官方声量数据对接，分国家和品类建立对标口径，竞品数据缺失时避免误判占比。",
+      "published": "2026-12-23",
+      "links": [
+        {
+          "text": "PPC Land 报道",
+          "url": "https://ppc.land/google-shows-agencies-which-clients-trail-rivals-in-ai-search/"
+        },
+        {
+          "text": "Google 代理版官方文档",
+          "url": "https://support.google.com/merchants/answer/16580507"
+        },
+        {
+          "text": "Google AI performance insights 指标文档",
+          "url": "https://support.google.com/merchants/answer/17200695"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-24-02",
+      "category": "新技术",
+      "secondary_category": "市场动态",
+      "region": "海外",
+      "title": "《大西洋月刊》与 ProRata 合作推出广告主 AI 可见度服务",
+      "summary": "12月22日媒体披露，《大西洋月刊》与ProRata合作开发赞助内容AI可见度服务，已在Destination Toronto、Range Rover活动中测试问答、视频文字稿及元数据优化。新闻区仍限制多类AI爬虫，服务拟于2027年向新老广告主推介，未公开价格及引用增量。",
+      "insight": "评估媒体合作时核对商业内容的爬虫政策、广告标识及可复验的引用量，避免将媒体权威度直接当作GEO效果。",
+      "published": "2026-12-22",
+      "links": [
+        {
+          "text": "Business of GTM 报道",
+          "url": "https://businessofgtm.com/articles/atlantic-prorata-ai-answers-branded-content"
+        },
+        {
+          "text": "Search Engine Roundtable 行业报道",
+          "url": "https://www.seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-24-03",
+      "category": "行业方法论",
+      "secondary_category": "市场动态",
+      "region": "海外",
+      "title": "Similarweb 监测：ChatGPT 广告主增至逾18万，美国周活跃广告主增长趋缓",
+      "summary": "Similarweb于12月20日发布监测：从3月30日至12月5日，Free与Go档观察广告主由602增至186987个，OpenAI称约90国开放广告。美国周活跃广告主自9月中旬约1.2万至1.3万，11月末一周广告点击率为0.51%，较7月底高点下降约60%。",
+      "insight": "将AI广告主数量、实际曝光、点击率和留存分开衡量，独立设置自然引用监测与付费投放预算复盘。",
+      "published": "2026-12-20",
+      "links": [
+        {
+          "text": "Similarweb 一手监测研究",
+          "url": "https://www.similarweb.com/blog/marketing/advertising/chatgpt-ad-stats//"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    },
+    {
+      "id": "2026-12-24-04",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "SmartRanking 监测68个网站：Google AI 搜索点击率中位数为2.57%",
+      "summary": "SmartRanking于12月22日更新研究，分析68个客户网站7月1日至12月14日6500万次AI展示，总体网站点击率中位数2.57%，移动端3.37%、桌面端1.51%，B2B为1.09%、电商为2.75%。产品页3.24%，博客及知识页1.68%；两类Google AI搜索合并统计。",
+      "insight": "按行业、终端和页面类型分层设置AI引用点击率基线，同时监测曝光和转化，避免跨场景直接比较。",
+      "published": "2026-12-22",
+      "links": [
+        {
+          "text": "SmartRanking 荷兰语一手研究",
+          "url": "https://smartranking.nl/onderzoek-ai-ctr-google/"
+        },
+        {
+          "text": "SmartRanking 英文版研究",
+          "url": "https://smartranking.nl/en/research-ai-ctr-google/"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    }
+  ],
+  "run": {
+    "candidates": 53,
+    "selected": 4,
+    "domestic_ratio": 0,
+    "domestic_ratio_30d": 0.3738,
+    "websearch_calls": 186,
+    "webfetch_calls": 100
+  }
+}
