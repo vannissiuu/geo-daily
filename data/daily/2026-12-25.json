@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-25",
+  "status": "normal",
+  "highlights": [
+    "品牌方采购将 GEO 交付拆到知识库、问题集、信源和验收规则，区域媒体与工具厂商也在补齐事实维护和监测能力。",
+    "ChatGPT 的检索受会话上下文和记忆设置影响，采购词实测也显示社区来源在 AI 摘要与自然搜索中的表现不同，监测应固定设置并分入口记录。",
+    "Google 已在部分 AI 摘要中测试商户级广告说明，商品卡和付费品牌展示应各自保留原始证据。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-25-01",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "元聚变以106万元中标广汽集团 GEO 标准化咨询项目",
+      "summary": "每日经济新闻援引元聚变公告称，广汽集团于12月22日确定其为项目中标方。项目纳入集团知识库、核心问题集、内容标准、信源选择和效果评估五项交付。",
+      "insight": "汽车集团项目可把问题集、事实维护和验收口径分别列成可交付清单。",
+      "published": "2026-12-24",
+      "links": [
+        {
+          "text": "每日经济新闻",
+          "url": "https://m.nbd.com.cn/articles/2026-12-24/4686865.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-25-02",
+      "category": "平台动态",
+      "platform": "ChatGPT",
+      "platform_topic": "检索与收录",
+      "region": "海外",
+      "title": "OpenAI 公开 ChatGPT 搜索排序和个性化机制",
+      "summary": "OpenAI 新说明列出相关性、时效性和用户意图等因素。提示词可被拆成多个查询，地理位置和启用时的记忆可能影响检索，第三方搜索服务也可能影响来源面板中的链接顺序。",
+      "insight": "对比默认会话与临时会话，并记录地区、记忆设置及来源面板顺序。",
+      "published": "2026-12-24",
+      "links": [
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html"
+        },
+        {
+          "text": "OpenAI 帮助中心",
+          "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-25-03",
+      "category": "新技术",
+      "region": "国内",
+      "title": "华商传媒上线陕西可信信源平台「风华智问 GEO」",
+      "summary": "华商传媒12月24日上线面向政府机构与品牌的 GEO 平台，把经采编核实的地方政务、文旅等内容整理为带出处、可更新的语料，并检查 AI 回答中的引用和表述偏差。（信源为企业发布稿）",
+      "insight": "区域项目可先建立有出处的事实清单，再按易错问题复测模型引用与表述。",
+      "published": "2026-12-24",
+      "links": [
+        {
+          "text": "华商传媒发布稿（澎湃号）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34774199"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B"
+    },
+    {
+      "id": "2026-12-25-04",
+      "category": "平台动态",
+      "platform": "Google",
+      "platform_topic": "广告与商业化",
+      "region": "海外",
+      "title": "Google 测试在 AI Overviews 广告上方展示逐家商户摘要",
+      "summary": "Search Engine Roundtable 于12月24日复现结果：带赞助标签的区块先给简短说明，再以项目符号概述各广告主的服务，随后显示可点击广告。测试覆盖范围尚未公布。",
+      "insight": "观察赞助区时分别截取广告摘要、品牌卖点和实际链接，保留查询与地区。",
+      "published": "2026-12-24",
+      "links": [
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-25-05",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Foundation 实测13个 B2B 采购词，9个 Google AI 摘要引用 Reddit",
+      "summary": "Foundation 作者在12月23日公布一组11月实测。13个中后段 B2B 类目词都触发 AI Overviews，其中9个引用 Reddit，而只有6个词的普通搜索前十含 Reddit。样本用于比较两类可见度。",
+      "insight": "分别监测社区讨论在自然结果和 AI 摘要中的出现，保留同一批采购问题作对照。",
+      "published": "2026-12-23",
+      "links": [
+        {
+          "text": "Search Engine Journal（研究作者供稿）",
+          "url": "https://www.searchenginejournal.com/why-reddit-still-matters-for-organic-discovery-even-with-ai-in-the-mix/600948/"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    },
+    {
+      "id": "2026-12-25-06",
+      "category": "新技术",
+      "region": "国内",
+      "title": "爱搜 GEO 2.0 上线整合商品卡与引用监测的看板",
+      "summary": "爱搜12月24日公布 GEO 2.0，将品牌提及、AI 电商、舆情、信源及官网诊断放入同一看板，可追踪商品卡曝光、挂卡率和对应对话。（信源为企业发布稿）",
+      "insight": "验收商品卡监测时可要求导出原始对话、采集端和来源链接，区分品牌提及与实际挂卡。",
+      "published": "2026-12-24",
+      "links": [
+        {
+          "text": "IT之家（产品发布稿）",
+          "url": "https://www.ithome.com/1/046/686.htm"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B"
+    }
+  ],
+  "run": {
+    "candidates": 53,
+    "selected": 6,
+    "domestic_ratio": 0.5,
+    "domestic_ratio_30d": 0.3805,
+    "websearch_calls": 246,
+    "webfetch_calls": 101
+  }
+}
