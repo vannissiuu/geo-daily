@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-28",
+  "status": "normal",
+  "highlights": [
+    "生成式回答的内容合规与信源识别开始细化到对话界面和视觉交互，视觉检索也扩展到网页证据发现。",
+    "对话购物、站长监测与发布者引荐采用不同统计口径，报告中应独立跟踪用户结构、引用和点击数据。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-28-01",
+      "category": "平台动态",
+      "region": "国内",
+      "title": "DeepSeek Search API 开放以文搜图和局部以图搜图",
+      "summary": "12月25日，DeepSeek 为 Search API 增加文字搜图和以图搜图，支持附加文字描述或圈定图片区域，返回图片及网页文本信息，按文本搜索同档计费。官方说明针对开发者接口。",
+      "insight": "把商品主图、局部截图和网页文字分开做检索测试，检查来源页能否正确对应型号。",
+      "published": "2026-12-25",
+      "links": [
+        {
+          "text": "IT之家",
+          "url": "https://www.ithome.com/1/047/740.htm"
+        },
+        {
+          "text": "DeepSeek 更新日志",
+          "url": "https://api-docs.deepseek.com/updates/"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "platform": "DeepSeek",
+      "platform_topic": "检索与收录"
+    },
+    {
+      "id": "2026-12-28-02",
+      "category": "行业政策",
+      "region": "国内",
+      "title": "全国网安标委就智能对话等场景的 AI 内容标识指南征求意见",
+      "summary": "12月25日，全国网安标委秘书处公布四项实践指南征求意见稿，涉及终端智能助手、智能对话、辅助办公及检测评估。智能对话稿细化文本、语音和实时视觉回答的生成内容提示场景。",
+      "insight": "在交付 AI 回答样例时保留生成标识和原文链接字段，核对对话、后台结果及导出样式。",
+      "published": "2026-12-25",
+      "links": [
+        {
+          "text": "全国网安标委",
+          "url": "https://www.tc260.org.cn/tc260/tzgg/202612/04ae3d2f4f764f3db3b5380b6ddd810f.shtml"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-28-03",
+      "category": "市场动态",
+      "region": "海外",
+      "title": "Flipkart 披露对话购用户中 58% 来自印度二三线城市",
+      "summary": "Flipkart于12月24日发布年度消费报告，其对话购入口58%的用户来自二三线城市；手机贡献该入口28%的订单金额，美妆、个护与时装合计占订单量约六成。",
+      "insight": "做印度电商 GEO 时按城市层级和类目分层实测商品发现，分别观察推荐和购买。",
+      "published": "2026-12-24",
+      "links": [
+        {
+          "text": "Flipkart 年度消费报告",
+          "url": "https://stories.flipkart.com/announcement/fliptrends-2026-smaller-cities-drive-conversational-shopping-and-seller-growth-on-flipkart"
+        },
+        {
+          "text": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/from-japani-balm-to-pickleball-what-india-shopped-for-on-flipkart-in-2026-126122401162_1.html"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-28-04",
+      "category": "舆情",
+      "region": "海外",
+      "title": "Meta AI 外部引用与出版商引荐取舍见于新公开的诉讼材料",
+      "summary": "12月23日重新提交的公开诉讼材料引述 Meta 员工对 AI 回答减少网站访问的担忧。原告材料还引述一次内部回测的外部引用率为0.24%，回测日期、题集和样本量未公开。",
+      "insight": "监测 Meta AI 时分别记录品牌提及、可点击外链和实收引荐，避免用内部回测做行业基准。",
+      "published": "2026-12-25",
+      "links": [
+        {
+          "text": "WebVisiblity 对诉讼材料的拆读",
+          "url": "https://www.webvisiblity.com/news/meta-ai-citations-entrepreneur-v-meta-filing"
+        },
+        {
+          "text": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "B"
+    },
+    {
+      "id": "2026-12-28-05",
+      "category": "平台动态",
+      "region": "海外",
+      "title": "Google 表示 Search Console 的非正式 MCP 接口可能下架",
+      "summary": "Google 的 John Mueller 于12月24日称，被发现可查询 Search Console 表现的 MCP 接口并非正式发布，可能很快撤下，建议长期集成使用现有 API。行业媒体复核该接口可读取 AI 概览和 AI 模式指标。",
+      "insight": "生产报表继续使用正式 Search Console API 获取 AI 曝光和点击，避免依赖未发布接口。",
+      "published": "2026-12-24",
+      "links": [
+        {
+          "text": "PPC Land",
+          "url": "https://ppc.land/google-left-a-search-console-door-open-for-ai-mueller-expects-it-to-shut/"
+        },
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "platform": "Google",
+      "platform_topic": "测量与数据"
+    }
+  ],
+  "run": {
+    "candidates": 48,
+    "selected": 5,
+    "domestic_ratio": 0.4,
+    "domestic_ratio_30d": 0.3947,
+    "websearch_calls": 223,
+    "webfetch_calls": 133
+  }
+}
