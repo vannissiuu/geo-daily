@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-29",
+  "status": "normal",
+  "highlights": [
+    "主流媒体的 GEO 协作开始提供共享语料接口和应用目录，交付检验可以沿授权、接口与 AI 引用逐层核对。",
+    "Google AI Mode 的新测试覆盖商家商品组合和追问入口，广告展示与自然回答应按各自的触发条件留证。",
+    "跨市场可见度榜首更迭和定时报表工具都指向持续复测，品牌提及、信源表现和引荐访问适合分开观察。"
+  ],
+  "entries": [
+    {
+      "category": "新技术",
+      "secondary_category": "市场动态",
+      "region": "国内",
+      "title": "30 家主流新闻网站上线智能传播联合平台，共建 GEO 可信信源",
+      "summary": "12 月 28 日，南方网、中安在线等 30 家网站联合上线共享语料库与智能应用汇等五个板块。南方网披露，首期共享语料包括 1,098 个语料包、33 个接口，平台首批上线 31 个智能应用，含多家媒体的 GEO 工具。（信源为企业发布稿）",
+      "insight": "核对共享语料的访问范围和转载权限，并实测平台上线后哪些媒体稿进入 AI 回答信源。",
+      "published": "2026-12-28",
+      "links": [
+        {
+          "text": "南方网·粤学习（共建方）",
+          "url": "https://news.southcn.com/node_179d29f1ce/62abadc7ee.shtml"
+        },
+        {
+          "text": "中安在线（共建方）",
+          "url": "https://api.app.anhuinews.com/content/10024999.html"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B",
+      "id": "2026-12-29-01"
+    },
+    {
+      "category": "平台动态",
+      "platform": "Google",
+      "platform_topic": "广告与商业化",
+      "region": "海外",
+      "title": "Google 在 AI Mode 测试同一商家的双轮播购物广告",
+      "summary": "Search Engine Watch 于 12 月 28 日展示 AI Mode 中出现的店铺广告。广告在商家名称和退货等说明下展示同站两组商品轮播，各商品带图、标题和促销价。该形式此前见于普通搜索，AI Mode 中的投放范围尚未公布。",
+      "insight": "按商家与商品分别保存广告曝光证据，抽查商品图、标题和促销价与落地页的一致性。",
+      "published": "2026-12-28",
+      "links": [
+        {
+          "text": "Search Engine Watch",
+          "url": "https://searchenginewatch.com/google-ai-mode-gets-a-new-store-ad-format-with-product-carousels/"
+        },
+        {
+          "text": "Today’s Marketing",
+          "url": "https://www.todays.marketing/news/google-ai-mode-tests-store-ad-with-product-carousels/"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "id": "2026-12-29-02"
+    },
+    {
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "SEOFOMO 首期对比 150 个主题与国家组合，近半 AI 可见度榜首品牌易主",
+      "summary": "Aleyda Solis 基于 Similarweb 数据，对比美、英、西三国五个行业共 50 个主题在 2026 年 1 月和 11 月的表现，150 个主题与国家组合中有 73 个榜首品牌更迭。榜首取自 ChatGPT、Gemini 和 Claude 的品牌可见度。",
+      "insight": "把品牌排名、信源影响力和引荐访问分开监测，按国家与主题复测榜首变化。",
+      "published": "2026-12-24",
+      "links": [
+        {
+          "text": "SEOFOMO AI Search Leaderboard 首期研究",
+          "url": "https://leaderboard.seofomo.co/"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C",
+      "id": "2026-12-29-03"
+    },
+    {
+      "category": "平台动态",
+      "platform": "Google",
+      "platform_topic": "检索与收录",
+      "region": "海外",
+      "title": "Google AI Overviews 与 AI Mode 的追问框被观察到扩大显示自动补全",
+      "summary": "Search Engine Roundtable 12 月 28 日展示两个入口的追问框都有自动补全，可用 Tab 采纳建议。媒体观察指 12 月 25 日前后出现范围扩大，AI Mode 在 6 月已有测试，Google 尚未披露覆盖范围。",
+      "insight": "把平台建议的追问纳入实际问题库，并与用户手输问题分别记录引用结果。",
+      "published": "2026-12-28",
+      "links": [
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "id": "2026-12-29-04"
+    },
+    {
+      "category": "新技术",
+      "region": "海外",
+      "title": "Searchable 开始向付费与试用工作区推出 GEO 定时任务",
+      "summary": "Searchable 自 12 月 24 日起逐步推出 Agent 定时任务，可在指定时区按日、周、月或每次提示词运行后执行。模板包括竞品检查、客户报告和信源排查，任务可设只读或变更前审批，成功执行后保存结果。",
+      "insight": "可把竞品声量和信源变动设为定时复查，先以只读运行验证结果，再配置修改权限。",
+      "published": "2026-12-24",
+      "links": [
+        {
+          "text": "Searchable 官方更新日志",
+          "url": "https://www.searchable.com/es/changelog/2026-12-24-scheduled-tasks?sa_e=tnsqo00bo0mse"
+        },
+        {
+          "text": "Searchable 定时任务文档",
+          "url": "https://docs.searchable.com/advanced/scheduled-tasks"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无",
+      "id": "2026-12-29-05"
+    }
+  ],
+  "run": {
+    "candidates": 44,
+    "selected": 5,
+    "domestic_ratio": 0.2,
+    "domestic_ratio_30d": 0.3866,
+    "websearch_calls": 187,
+    "webfetch_calls": 103
+  }
+}
