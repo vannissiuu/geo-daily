@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-30",
+  "status": "normal",
+  "highlights": [
+    "购物助手正在扩大餐厅和商品发现入口，方案商可同时跟踪品牌自营商城接入与对话候选的呈现。",
+    "同题购物建议会随包装规格和优惠口径变化，比较结果要固定规格与地区，并记录商品替换。",
+    "韩国监管研究将广告性推荐披露及自营商品优待放进同一框架，监测应保存推荐性质与标注证据。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-30-01",
+      "category": "行业政策",
+      "region": "海外",
+      "title": "韩国公正交易委员会发布 AI 服务竞争报告，关注付费推荐披露",
+      "summary": "韩国公正交易委员会12月29日发布报告，分析AI助手偏向自家及合作方商品、披露广告性推荐不足等风险。约500名韩国受访者中，56.8%自评无法区分客观推荐与广告性推荐。报告提出后续研究方向。",
+      "insight": "对韩国渠道分别记录自然、付费和自营推荐，并保存用户看到的披露截图。",
+      "published": "2026-12-29",
+      "links": [
+        {
+          "text": "韩国政府政策简报",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795746&pWise=main&pWiseMain=L4"
+        },
+        {
+          "text": "PPC Land",
+          "url": "https://ppc.land/advice-or-an-ad-when-ai-recommends-57-of-koreans-surveyed-cant-tell/"
+        }
+      ],
+      "source_type": "官方",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-30-02",
+      "category": "新技术",
+      "region": "国内",
+      "title": "腾讯“小元”上线安卓应用商店，支持对话查餐厅和筛选商品",
+      "summary": "腾讯元宝团队开发的个人AI助手“小元”12月25日上架苹果商店，29日上架小米、华为、vivo等安卓商店，仍需邀请码。用户可用自然语言查找餐厅、筛选商品及查询价格，执行下单前需确认。报道未披露供给来源或排序规则。",
+      "insight": "用相同地区、预算和偏好试测商户与商品候选，并记录可见的来源线索。",
+      "published": "2026-12-29",
+      "links": [
+        {
+          "text": "IT之家",
+          "url": "https://www.ithome.com/1/049/362.htm"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-30-03",
+      "category": "市场动态",
+      "region": "海外",
+      "title": "韩国 Pickle 与 imweb 签约，计划让 AI 助手直接推荐品牌自营商城商品",
+      "summary": "12月29日披露的合作计划把 imweb 上的品牌自营商城接入 Pickle。助手可按需求筛选商品、加购物车并填写订单，付款由用户确认。首个拟接入品牌为 Torriden，计划配合其2027年1月迁移官网商城推进。",
+      "insight": "为自营商城准备可检索的产品属性，按搜索、推荐、结账分别验证接入效果。",
+      "published": "2026-12-29",
+      "links": [
+        {
+          "text": "韩国《金融新闻》",
+          "url": "https://www.fnnews.com/news/202612291056136951"
+        },
+        {
+          "text": "VentureSquare",
+          "url": "https://www.venturesquare.net/en/1140718/"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-30-04",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Tom’s Guide 单人对照：ChatGPT Dots 和 Meta Muse 的购物推荐受规格与优惠口径影响",
+      "summary": "Tom’s Guide 12月28日发布英国单人实测。两款助手初查 Switch 2 最低价均为389.99英镑，Dots 另找到订阅商家邮件可再减5英镑的优惠。杂货篮对照中，购物篮包装和促销口径不一，报道中的节省额不可直接横比。",
+      "insight": "为购物代理固定规格、促销条件、邮编和时点，单列缺货与商品替换。",
+      "published": "2026-12-28",
+      "links": [
+        {
+          "text": "Tom’s Guide",
+          "url": "https://www.tomsguide.com/ai/chatgpt/i-wanted-chatgpt-dots-meta-muse-to-save-me-usd100-a-month-heres-which-one-delivered"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    }
+  ],
+  "run": {
+    "candidates": 54,
+    "selected": 4,
+    "domestic_ratio": 0.25,
+    "domestic_ratio_30d": 0.3932,
+    "websearch_calls": 190,
+    "webfetch_calls": 109
+  }
+}
