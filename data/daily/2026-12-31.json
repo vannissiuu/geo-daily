@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-31",
+  "status": "normal",
+  "highlights": [
+    "地方媒体以公共技术模块和联盟合作扩展可信信源供给，商会、高校和保险成为可跟踪的落地场景。",
+    "新闻检索对照实验显示，答案带引用与读者点击来源是两项不同指标，方案验收应分别计量。",
+    "部分企业开始用年度合同和专项预算采购 GEO，工具交付则需要解释平台报表与跨平台复测各自覆盖的范围。"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-31-01",
+      "category": "新技术",
+      "secondary_category": "市场动态",
+      "region": "国内",
+      "title": "宁波日报宣布开源「天一可信 GEO」公共模块，组建 1+10 融媒信源联盟",
+      "summary": "宁波日报报业集团12月30日宣布开放自研平台的公共模块，包含语料管理、分发和监测分析。同日联合10家区县融媒体中心组建信源联盟，首批场景覆盖高校、保险和商会。（信源为企业发布稿）",
+      "insight": "对接地方媒体时，先确认公共模块的实际授权、供稿权限与更新责任，再按行业验证语料是否被 AI 引用。",
+      "published": "2026-12-30",
+      "links": [
+        {
+          "text": "观媒网转载甬派报道",
+          "url": "https://guan.media/news/detail_84338.html"
+        },
+        {
+          "text": "中国宁波网｜商会场景",
+          "url": "https://www.cnnb.com.cn/yongpai/static_pages/news/2026/12/30/6b3506a5e4b0a3a745fa0efe.html"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B"
+    },
+    {
+      "id": "2026-12-31-02",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "367 人新闻检索实验：Google AI Mode 组 86.2% 未点击外部来源",
+      "summary": "研究者12月28日公开预注册实验。367名参与者通过三种检索界面完成时事任务，未点击外链的比例在 Google AI Mode 组为86.2%，纯链接组为3.3%，含新闻卡片等增强功能组为13.1%。",
+      "insight": "评估新闻与品牌事实的 AI 曝光时，把答案引用率和来源点击率分别验收，并按查询意图区分样本。",
+      "published": "2026-12-28",
+      "links": [
+        {
+          "text": "arXiv｜Rieger 等论文",
+          "url": "https://arxiv.org/abs/2612.44610"
+        },
+        {
+          "text": "论文全文与实验结果",
+          "url": "https://arxiv.org/html/2612.44610v1"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    },
+    {
+      "id": "2026-12-31-03",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "百分点科技披露其 GEO 客户样本年合同额中位数约 30 万元",
+      "summary": "百分点科技在12月29日刊发的专访中称，其2026年客户样本的纯 GEO 年度服务合同额中位数约30万元，部分汽车客户年投入100万至200万元。统计范围限于该公司客户，原文未披露样本量。",
+      "insight": "给车企报价时按车型推荐、信息准确和线索承接拆验收，引用金额时同时注明服务范围和样本口径。",
+      "published": "2026-12-29",
+      "links": [
+        {
+          "text": "21财经｜新莓 daybreak 专访",
+          "url": "https://m.21jingji.com/article/20261229/herald/06a7bec58320071036331f289036cea6.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-31-04",
+      "category": "舆情",
+      "region": "海外",
+      "title": "Digiday 采访：平台自带 AI 可见度数据，第三方厂商强调跨平台验证",
+      "summary": "Digiday 12月30日采访顾问与工具商，讨论 Google 和 OpenAI 推出自有可见度数据后对 GEO 创业公司的影响。受访者分歧集中在单平台数据的替代作用，以及第三方跨平台测量和独立校验的价值。",
+      "insight": "把平台原生报表纳入交付，并用同一组问题展示跨平台对标和可追溯的独立复测。",
+      "published": "2026-12-30",
+      "links": [
+        {
+          "text": "Digiday 原创采访",
+          "url": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2026-12-31-05",
+      "category": "新技术",
+      "region": "海外",
+      "title": "Position Edge 为本地商家上线三平台 AI 推荐监测服务",
+      "summary": "Position Edge 12月28日宣布推出 AI Business Visibility，按城市和行业在 ChatGPT、Gemini、Perplexity 重复提问，记录商家与竞品被提及的频次，并检查网站可抓取性和商户资料一致性。（信源为企业发布稿）",
+      "insight": "把城市与服务意图交叉设置为固定题组，交付推荐频次前先核对店名、电话和官网可抓取性。",
+      "published": "2026-12-28",
+      "links": [
+        {
+          "text": "EIN Presswire｜Position Edge 发布稿",
+          "url": "https://www.einpresswire.com/article/964815094/position-edge-launches-service-showing-local-businesses-whether-chatgpt-recommends-them"
+        }
+      ],
+      "source_type": "企业发布稿",
+      "soft_class": "B"
+    }
+  ],
+  "run": {
+    "candidates": 45,
+    "selected": 5,
+    "domestic_ratio": 0.4,
+    "domestic_ratio_30d": 0.3932,
+    "websearch_calls": 158,
+    "webfetch_calls": 90
+  }
+}
