@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-01",
+  "status": "normal",
+  "highlights": [
+    "九号采购把内容引用、商品卡露出与阶段复盘写入同一年期服务，短交通品牌投标可直接对照三类交付。",
+    "同一引荐参数可能出现在两款 AI 搜索入口，流量归因宜与来源域、访问记录交叉核验。",
+    "固定题集、记录引用采集变更和拆分机器人流量，有助于避免把工具口径变化误当成 GEO 结果。"
+  ],
+  "entries": [
+    {
+      "id": "2027-01-01-01",
+      "category": "市场动态",
+      "region": "国内",
+      "title": "九号公司公开征集 2027 年短交通 GEO 服务商，要求监测商品卡露出",
+      "summary": "12月30日公开转载的招募公告显示，九号联合拟招募1家供应商，服务期为签约后一年。工作涵盖AI检索与引用监测、图文和短视频及商品卡露出优化，预算未公开，报名至1月18日19时。",
+      "insight": "为短交通品牌报价时，分别列出场景题集、内容引用验证与商品卡露出指标，并区分资格门槛和项目预算。",
+      "published": "2026-12-30",
+      "links": [
+        {
+          "text": "立达标讯转载招募公告",
+          "url": "https://www.arrbid.com/biddetail/2026-331A45476E124E9D89A467F176808AF1.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无"
+    },
+    {
+      "id": "2027-01-01-02",
+      "category": "平台动态",
+      "region": "海外",
+      "title": "ChatGPT 英国搜索引用中被观察到 Google AI 引荐参数",
+      "summary": "Search Engine Roundtable 12月31日报道，Peec AI 在英国 ChatGPT 样本中发现，带来源的对话约3.8%含 Google 英国 AI 引荐参数。Glenn Gabe 披露也在另一监测工具看到该参数。样本规模及链接来源机制尚未公布。",
+      "insight": "不要仅按这一参数把到站流量归给 Google，交叉核对来源域、其他归因参数和原始访问记录。",
+      "published": "2026-12-31",
+      "links": [
+        {
+          "text": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html"
+        }
+      ],
+      "source_type": "中立媒体",
+      "soft_class": "无",
+      "platform": "ChatGPT",
+      "platform_topic": "测量与数据"
+    },
+    {
+      "id": "2027-01-01-03",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Wellows 用 339 个固定问题公开自家品牌的四入口可见度变化",
+      "summary": "Wellows 12月30日公布自家品牌的追踪记录。7月至11月以固定339个问题比较四个入口，Google AI Mode 非品牌问题回答中的提及率由17.7%降至2.7%。11月引用采集方法有调整，引用率跨月需谨慎比较。",
+      "insight": "每月锁定问句和采集入口，分别报告品牌提及与网站引用，并标出测量口径切换日期。",
+      "published": "2026-12-30",
+      "links": [
+        {
+          "text": "Wellows 一手监测",
+          "url": "https://wellows.com/blog/wellows-ai-visibility-public-log/"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    },
+    {
+      "id": "2027-01-01-04",
+      "category": "行业方法论",
+      "region": "海外",
+      "title": "Seer 单站日志实测将用户代理助手与其他机器人流量分开",
+      "summary": "Seer 12月29日公布自站11月20日至12月16日的日志分析，机器人占页面请求约95%。作者分类后估计，代表用户访问的 AI 助手约占机器人页面加载量7%。结果只覆盖 Seer 单站。",
+      "insight": "分开报告响应 AI 用户需求的访问、搜索抓取和其他自动流量，再用站内事件复核能否产生有效线索。",
+      "published": "2026-12-29",
+      "links": [
+        {
+          "text": "Seer Interactive 一手监测",
+          "url": "https://seerinteractive.com/insights/95-of-my-web-traffic-is-bots-why-that-doesnt-change-my-marketing-much"
+        }
+      ],
+      "source_type": "一手研究",
+      "soft_class": "C"
+    }
+  ],
+  "run": {
+    "candidates": 36,
+    "selected": 4,
+    "domestic_ratio": 0.25,
+    "domestic_ratio_30d": 0.3966,
+    "websearch_calls": 168,
+    "webfetch_calls": 96
+  }
+}
